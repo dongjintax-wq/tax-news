@@ -1,6 +1,114 @@
 {
- "updatedAt": 1798559106908,
+ "updatedAt": 1798582339783,
  "articles": [
+  {
+   "id": "1218c6ccad67c698",
+   "title": "체납자에 “빚내서라도 세금 내라”…납세자연맹, 국세청 징수실적주의 정면 비판",
+   "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61780",
+   "source": "세정일보",
+   "summary": "",
+   "time": 1798581656000,
+   "firstSeen": 1798582339782
+  },
+  {
+   "id": "e1e84258392fddef",
+   "title": "가상자산 과세 2029년으로 연기⋯손실은 3년간 이월공제",
+   "link": "http://www.joseilbo.com/news/news_read.php?class=7&uid=582824",
+   "source": "조세일보",
+   "summary": "",
+   "time": 1798581600000,
+   "firstSeen": 1798582339782
+  },
+  {
+   "id": "6a308f311c531fa0",
+   "title": "기업성장 투자기구 배당소득 9% 분리과세⋯자산형성 지원 확대",
+   "link": "http://www.joseilbo.com/news/news_read.php?class=7&uid=582823",
+   "source": "조세일보",
+   "summary": "",
+   "time": 1798581600000,
+   "firstSeen": 1798582339782
+  },
+  {
+   "id": "f6831e8ac1f9e6b2",
+   "title": "세무사회, '2026 연말정산 세무' 발간…신고부터 4대보험 정산까지",
+   "link": "http://www.joseilbo.com/news/news_read.php?class=10&uid=582821",
+   "source": "조세일보",
+   "summary": "",
+   "time": 1798580400000,
+   "firstSeen": 1798582339782
+  },
+  {
+   "id": "4b83ff7691110b5d",
+   "title": "[세무사, 또 하나의 인생] 세무사업 40년 김성일 세무사…라오스 아이들과 함께한 18년",
+   "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61715",
+   "source": "세정일보",
+   "summary": "",
+   "time": 1798579867000,
+   "firstSeen": 1798582339782
+  },
+  {
+   "id": "ace592da94588321",
+   "title": "[기고] 아이작 뉴턴도 예측하지 못한 대한민국 세법",
+   "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61783",
+   "source": "세정일보",
+   "summary": "",
+   "time": 1798579574000,
+   "firstSeen": 1798582339782
+  },
+  {
+   "id": "fee3a8e121a38481",
+   "title": "[아듀 `26] ‘국세청장의 첫 비서실장’부터 ‘세무사시험 AI 부정행위’까지…올해 세정가 뉴스 TOP 14",
+   "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61724",
+   "source": "세정일보",
+   "summary": "",
+   "time": 1798579353000,
+   "firstSeen": 1798582339782
+  },
+  {
+   "id": "322ffea55cffb613",
+   "title": "중부지방세무사회, 안나의집에 후원금 100만원 전달…배식 봉사도",
+   "link": "http://www.joseilbo.com/news/news_read.php?class=10&uid=582818",
+   "source": "조세일보",
+   "summary": "",
+   "time": 1798579200000,
+   "firstSeen": 1798582339782
+  },
+  {
+   "id": "aed0b59628b85c06",
+   "title": "이광재, 배달앱 수수료·배달비 차감 후 간이과세 판정 추진",
+   "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61782",
+   "source": "세정일보",
+   "summary": "",
+   "time": 1798578872000,
+   "firstSeen": 1798582339782
+  },
+  {
+   "id": "c3caaf5f6ce2fd04",
+   "title": "김선교, 한센인정착마을 부동산 지방세 면제 ′30년까지 연장 추진",
+   "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61781",
+   "source": "세정일보",
+   "summary": "",
+   "time": 1798578869000,
+   "firstSeen": 1798582339782
+  },
+  {
+   "id": "70dc31a100d607b1",
+   "title": "세무사회, '2026 핵심 개정세법' 발간…국민 누구나 무료 열람",
+   "link": "http://www.joseilbo.com/news/news_read.php?class=10&uid=582817",
+   "source": "조세일보",
+   "summary": "",
+   "time": 1798578600000,
+   "firstSeen": 1798582339782
+  },
+  {
+   "id": "4480c5bb3e77d2f7",
+   "title": "인천지방세무사회·인천시, 고향사랑기부제 활성화 업무협약 체결",
+   "link": "http://www.joseilbo.com/news/news_read.php?class=10&uid=582816",
+   "source": "조세일보",
+   "summary": "",
+   "time": 1798578000000,
+   "firstSeen": 1798582339782
+  },
   {
    "id": "6fccb42f60d840db",
    "title": "관세청은 어떻게 수출입 실적 조작한 무역범죄를 적발했을까",
