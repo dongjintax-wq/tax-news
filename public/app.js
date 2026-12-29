@@ -80,7 +80,9 @@ function card(a) {
       el('summary', { textContent: `관련 기사 ${a.related.length}건` }),
       el('ul', {}, ...a.related.map((r) => el('li', {}, link(r), el('span', { textContent: r.source }))))));
   }
-  return el('article', { className: read.has(a.id) ? 'read' : '' }, body, star);
+  const tile = el('article', { className: read.has(a.id) ? 'read' : '' }, body, star);
+  tile.dataset.cat = a.category;
+  return tile;
 }
 
 function matches(a, words) {
@@ -92,6 +94,7 @@ function renderTabs() {
   const tabs = [{ id: 'all', name: '전체' }, ...data.categories, { id: 'saved', name: `저장 ${saved.size}` }];
   $('tabs').replaceChildren(...tabs.map((t) => {
     const b = el('button', { type: 'button', textContent: t.name });
+    b.dataset.cat = t.id;
     b.setAttribute('aria-pressed', t.id === tab);
     b.addEventListener('click', () => { tab = t.id; limit = PAGE; renderTabs(); renderList(); scrollTo(0, 0); });
     return b;
@@ -105,12 +108,16 @@ function renderList() {
   const items = pool.filter((a) => matches(a, words));
   const nodes = [];
   let day = '';
+  let grid;
   for (const a of items.slice(0, limit)) {
     if (dayKey(a.time) !== day) {
       day = dayKey(a.time);
-      nodes.push(el('h2', { textContent: dayLabel(a.time) }));
+      grid = el('div', { className: 'grid' });
+      nodes.push(el('h2', { textContent: dayLabel(a.time) }), grid);
     }
-    nodes.push(card(a));
+    const tile = card(a);
+    if (a === items[0] && tab !== 'saved' && !words.length) tile.classList.add('lead'); // 최신 기사는 큰 칸으로
+    grid.append(tile);
   }
   if (!items.length) {
     const text = words.length ? '검색 결과가 없습니다.'

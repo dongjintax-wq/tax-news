@@ -23,6 +23,8 @@ test('RSS 해석: 엔티티, CDATA, 언론사 꼬리표, 위험한 링크', () =
 
 test('세무와 무관한 기사는 거르고 오래된 기사는 지운다', () => {
   assert.equal(isTaxNews(art('1', '삼양그룹, 연말 이웃사랑성금 기탁')), false);
+  assert.equal(isTaxNews(art('2', '해킹 정보 공유', { summary: '(조세금융신문=홍길동 기자) 은행과 보험' })), false);
+  assert.equal(isTaxNews(art('3', '유튜버 창업', { summary: '(조세금융신문=홍길동 기자) 법인세 감면' })), true);
   const old = art('o', '세금', { time: NOW - 31 * 86400000, firstSeen: 1 });
   const kept = art('k', '세금 소식', { firstSeen: 5 });
   const r = merge([old, kept], [art('k', '세금 소식'), art('n', '국세청 발표')], NOW);
