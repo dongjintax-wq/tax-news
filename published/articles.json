@@ -1,6 +1,159 @@
 {
- "updatedAt": 1798528853688,
+ "updatedAt": 1798559106908,
  "articles": [
+  {
+   "id": "6fccb42f60d840db",
+   "title": "관세청은 어떻게 수출입 실적 조작한 무역범죄를 적발했을까",
+   "link": "https://www.tfmedia.co.kr/news/article.html?no=210215",
+   "source": "조세금융신문",
+   "summary": "",
+   "time": 1798551378000,
+   "firstSeen": 1798559106907
+  },
+  {
+   "id": "a1a1d5761c3fd583",
+   "title": "[이슈체크] ‘회계사‧세무사’ 본 시험 안 쳐도 자격 주던 시절…그 기원은 '일제 강점'",
+   "link": "https://www.tfmedia.co.kr/news/article.html?no=210213",
+   "source": "조세금융신문",
+   "summary": "",
+   "time": 1798541679000,
+   "firstSeen": 1798559106907
+  },
+  {
+   "id": "8268dbc25cddd2cf",
+   "title": "내년 직장인 세금 얼마나 줄까…연봉 8천500만원 최대 55만원↓",
+   "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61777",
+   "source": "세정일보",
+   "summary": "",
+   "time": 1798537624000,
+   "firstSeen": 1798559106907
+  },
+  {
+   "id": "f0d9e1f5a4498a2b",
+   "title": "국세청·플랫폼·범용 AI '삼중 공세'…\"AI 활용되는 세무서비스 질서 만들어야\"",
+   "link": "https://www.taxtimes.co.kr/news/article.html?no=278470",
+   "source": "한국세정신문",
+   "summary": "",
+   "time": 1798536914000,
+   "firstSeen": 1798559106907
+  },
+  {
+   "id": "1ac4680964fd8c7b",
+   "title": "[전문가 칼럼] 관세 성실신고확인제도, 실질적 기업 지원이 성패 가른다",
+   "link": "https://www.tfmedia.co.kr/news/article.html?no=210210",
+   "source": "조세금융신문",
+   "summary": "",
+   "time": 1798536667000,
+   "firstSeen": 1798559106907
+  },
+  {
+   "id": "deefd5bb13fe8631",
+   "title": "국세청·민간 플랫폼·범용 AI ‘삼중 압박’…코너 몰린 세무사들, 'AI 대응 위기'",
+   "link": "https://www.tfmedia.co.kr/news/article.html?no=210208",
+   "source": "조세금융신문",
+   "summary": "",
+   "time": 1798535948000,
+   "firstSeen": 1798559106907
+  },
+  {
+   "id": "99d4f89dafc1c477",
+   "title": "[인사] 한국산업은행",
+   "link": "https://www.tfmedia.co.kr/news/article.html?no=210212",
+   "source": "조세금융신문",
+   "summary": "",
+   "time": 1798535906000,
+   "firstSeen": 1798559106907
+  },
+  {
+   "id": "40e9b8a15a00b44d",
+   "title": "이종탁의 파묵(破默)…서울세무사회, 본회에 “‘CTA 양도프로그램 의혹’ 소명하라”",
+   "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61776",
+   "source": "세정일보",
+   "summary": "",
+   "time": 1798535873000,
+   "firstSeen": 1798559106907
+  },
+  {
+   "id": "ced23f767c9cd27c",
+   "title": "“13월의 월급, 알면 달라진다”…세무사회, '연말정산 세무' 발간",
+   "link": "https://www.intn.co.kr/news/articleView.html?idxno=3001323",
+   "source": "국세신문",
+   "summary": "",
+   "time": 1798533793000,
+   "firstSeen": 1798559106907
+  },
+  {
+   "id": "cf496f3bc1e7ae1f",
+   "title": "중소기업 게임 제작비 10% 세액공제⋯영상·웹툰 기업 지원도 확대",
+   "link": "http://www.joseilbo.com/news/news_read.php?class=7&uid=582809",
+   "source": "조세일보",
+   "summary": "",
+   "time": 1798533000000,
+   "firstSeen": 1798559106907
+  },
+  {
+   "id": "5e3c7199de07fb28",
+   "title": "인천지방세무사회-인천광역시, 고향사랑기부제 활성화 협약",
+   "link": "https://www.intn.co.kr/news/articleView.html?idxno=3001322",
+   "source": "국세신문",
+   "summary": "",
+   "time": 1798532591000,
+   "firstSeen": 1798559106907
+  },
+  {
+   "id": "140bb0fec59c57f2",
+   "title": "한세회, ‘2026 연말정산 세무’ 발간…개정세법부터 4대보험 정산까지",
+   "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61775",
+   "source": "세정일보",
+   "summary": "",
+   "time": 1798532145000,
+   "firstSeen": 1798559106907
+  },
+  {
+   "id": "02fdd2bf05d3ce8c",
+   "title": "인천세무사회, 고향사랑기부제 활성화 인천시와 ‘맞손’",
+   "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61774",
+   "source": "세정일보",
+   "summary": "",
+   "time": 1798531907000,
+   "firstSeen": 1798559106907
+  },
+  {
+   "id": "0df13e0f10e881c8",
+   "title": "닻 올린 한국CPA세무사협회 “회계사이자 세무사, 책임 있는 목소리 낼 것”",
+   "link": "https://www.tfmedia.co.kr/news/article.html?no=210206",
+   "source": "조세금융신문",
+   "summary": "",
+   "time": 1798529489000,
+   "firstSeen": 1798559106907
+  },
+  {
+   "id": "cc0d33301cf2aba2",
+   "title": "중부세무사회, 올해도 '안나의집' 배식봉사…성금도 전달",
+   "link": "https://www.taxtimes.co.kr/news/article.html?no=278467",
+   "source": "한국세정신문",
+   "summary": "",
+   "time": 1798529369000,
+   "firstSeen": 1798559106907
+  },
+  {
+   "id": "4f24df758e353a5b",
+   "title": "중부세무사회, 안나의집 찾아 배식 봉사…후원금 100만원 전달",
+   "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61773",
+   "source": "세정일보",
+   "summary": "",
+   "time": 1798529305000,
+   "firstSeen": 1798559106907
+  },
+  {
+   "id": "f33fadc2dc3ee3eb",
+   "title": "중부지방세무사회, 안나의집에 '따뜻한 한 끼, 따뜻한 정' 나눠",
+   "link": "https://www.intn.co.kr/news/articleView.html?idxno=3001318",
+   "source": "국세신문",
+   "summary": "",
+   "time": 1798529160000,
+   "firstSeen": 1798559106907
+  },
   {
    "id": "59b44095be31befb",
    "title": "[이슈체크] 신혼부부면 1억5천 증여해도 세금 0원?…금수저 지원법된 결혼‧출산증여공제",
