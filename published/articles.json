@@ -1,6 +1,24 @@
 {
- "updatedAt": 1798527822887,
+ "updatedAt": 1798528853688,
  "articles": [
+  {
+   "id": "59b44095be31befb",
+   "title": "[이슈체크] 신혼부부면 1억5천 증여해도 세금 0원?…금수저 지원법된 결혼‧출산증여공제",
+   "link": "https://www.tfmedia.co.kr/news/article.html?no=210204",
+   "source": "조세금융신문",
+   "summary": "",
+   "time": 1798528568000,
+   "firstSeen": 1798528853688
+  },
+  {
+   "id": "1a0dfed0b76ee998",
+   "title": "세무사회, 올해도 '핵심 개정세법' 가장 먼저 발간해 무료 배포",
+   "link": "https://www.taxtimes.co.kr/news/article.html?no=278466",
+   "source": "한국세정신문",
+   "summary": "",
+   "time": 1798528181000,
+   "firstSeen": 1798528853688
+  },
   {
    "id": "f2ae464849fc8205",
    "title": "세관 직원들이 직접 만든 AI 도구…올 하반기 최우수상은 무엇?",
