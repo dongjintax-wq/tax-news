@@ -22,6 +22,27 @@ function el(tagName, props = {}, ...children) {
   return node;
 }
 
+// 분야별 아이콘 (24x24 선 그림)
+const ICONS = {
+  ruling: 'M12 4v16M7 20h10M5 7h14M5 7l-3 7a3 3 0 0 0 6 0zM19 7l-3 7a3 3 0 0 0 6 0z',
+  property: 'M3 11.5 12 4l9 7.5M5.5 9.8V20h13V9.8M10 20v-6h4v6',
+  law: 'M12 6.5C10 5 7 4.5 3.5 4.5v13.5c3.5 0 6.5.5 8.5 2 2-1.5 5-2 8.5-2V4.5C17 4.5 14 5 12 6.5zM12 6.5V20',
+  audit: 'M10.5 4a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13zM15.2 15.2 21 21',
+  filing: 'M6 3h12v18H6zM9 6.5h6v3H9zM9 13.5h.01M12 13.5h.01M15 13.5h.01M9 17h.01M12 17h.01M15 17h.01',
+  etc: 'M4 10v4h3l8 4.5v-13L7 10zM18.5 9.5a3.5 3.5 0 0 1 0 5M7.5 14l1.5 6h2.5l-1.2-4.5',
+};
+function icon(category, className) {
+  const NS = 'http://www.w3.org/2000/svg';
+  const svg = document.createElementNS(NS, 'svg');
+  const path = document.createElementNS(NS, 'path');
+  svg.setAttribute('viewBox', '0 0 24 24');
+  svg.setAttribute('class', className);
+  svg.setAttribute('aria-hidden', 'true');
+  path.setAttribute('d', ICONS[category] ?? ICONS.etc);
+  svg.append(path);
+  return svg;
+}
+
 const kst = (t, opt) => new Intl.DateTimeFormat('ko-KR', { timeZone: 'Asia/Seoul', ...opt }).format(t);
 const dayKey = (t) => kst(t, { year: 'numeric', month: '2-digit', day: '2-digit' });
 
@@ -51,10 +72,12 @@ function link(a, className) {
 }
 
 function card(a) {
+  const label = el('div', { className: 'label' }, icon(a.category, 'chip'));
   const meta = el('div', { className: 'meta' });
-  if (lastVisit && a.firstSeen > lastVisit && !read.has(a.id)) meta.append(el('span', { className: 'new', textContent: '새 기사' }));
+  const isNew = lastVisit && a.firstSeen > lastVisit && !read.has(a.id);
   const cat = data.categories.find((c) => c.id === a.category);
-  if (cat) meta.append(el('span', { className: 'cat', textContent: cat.name }));
+  if (cat) label.append(el('span', { className: 'cat', textContent: cat.name }));
+  if (isNew) label.append(el('span', { className: 'new', textContent: 'NEW', title: '지난번 이후 새 기사' }));
   meta.append(el('span', { textContent: a.source }), el('time', { textContent: ago(a.time), title: kst(a.time, { dateStyle: 'medium', timeStyle: 'short' }) }));
 
   const star = el('button', { type: 'button', className: 'star' });
@@ -73,14 +96,16 @@ function card(a) {
   });
   paint();
 
-  const body = el('div', { className: 'body' }, meta, el('h3', {}, link(a)));
+  const body = el('div', { className: 'body' }, label, el('h3', {}, link(a)));
   if (a.summary) body.append(el('p', { className: 'summary', textContent: a.summary }));
+  body.append(meta);
   if (a.related?.length) {
     body.append(el('details', {},
       el('summary', { textContent: `관련 기사 ${a.related.length}건` }),
       el('ul', {}, ...a.related.map((r) => el('li', {}, link(r), el('span', { textContent: r.source }))))));
   }
-  const tile = el('article', { className: read.has(a.id) ? 'read' : '' }, body, star);
+  const tile = el('article', { className: read.has(a.id) ? 'read' : '' }, icon(a.category, 'mark'), body, star);
+  if (a.related?.length >= 2) tile.classList.add('hot'); // 여러 언론사가 다룬 소식
   tile.dataset.cat = a.category;
   return tile;
 }
@@ -106,17 +131,25 @@ function renderList() {
   const pool = tab === 'saved' ? [...saved.values()].sort((a, b) => b.time - a.time)
     : data.news.filter((a) => tab === 'all' || a.category === tab);
   const items = pool.filter((a) => matches(a, words));
+  // 맨 위 큰 칸: 최근 24시간에 가장 많은 언론사가 다룬 소식 (같으면 최신)
+  let lead = null;
+  if (tab !== 'saved' && !words.length && items.length) {
+    lead = items.filter((a) => items[0].time - a.time < DAY).reduce((x, y) => (y.related.length > x.related.length ? y : x));
+    items.splice(items.indexOf(lead), 1);
+    items.unshift(lead);
+  }
   const nodes = [];
   let day = '';
   let grid;
   for (const a of items.slice(0, limit)) {
-    if (dayKey(a.time) !== day) {
-      day = dayKey(a.time);
+    const head = a === lead && items[1] ? items[1] : a; // 큰 칸은 바로 아래 날짜 묶음에 둡니다
+    if (dayKey(head.time) !== day) {
+      day = dayKey(head.time);
       grid = el('div', { className: 'grid' });
-      nodes.push(el('h2', { textContent: dayLabel(a.time) }), grid);
+      nodes.push(el('h2', { textContent: dayLabel(head.time) }), grid);
     }
     const tile = card(a);
-    if (a === items[0] && tab !== 'saved' && !words.length) tile.classList.add('lead'); // 최신 기사는 큰 칸으로
+    if (a === lead) tile.classList.add('lead');
     grid.append(tile);
   }
   if (!items.length) {
