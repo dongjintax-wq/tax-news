@@ -1,6 +1,60 @@
 {
- "updatedAt": 1798526108649,
+ "updatedAt": 1798526884575,
  "articles": [
+  {
+   "id": "9a38cd28acdf017e",
+   "title": "대형 금융사가 포착한 해킹 정보, 중소형 금융사도 실시간으로 본다",
+   "link": "https://www.tfmedia.co.kr/news/article.html?no=210203",
+   "source": "조세금융신문",
+   "summary": "",
+   "time": 1798526653000,
+   "firstSeen": 1798526884575
+  },
+  {
+   "id": "12bdc86bc29e54af",
+   "title": "관세청, TBFC 특수단 출범 4개월…'자본시장 교란' 범죄 수천억 적발",
+   "link": "http://www.joseilbo.com/news/news_read.php?class=8&uid=582794",
+   "source": "조세일보",
+   "summary": "",
+   "time": 1798526522000,
+   "firstSeen": 1798526884575
+  },
+  {
+   "id": "b207ffa002d70443",
+   "title": "장동규(전 서광주세무서 소득세과장) 세무사 개업",
+   "link": "https://www.taxtimes.co.kr/news/article.html?no=278463",
+   "source": "한국세정신문",
+   "summary": "",
+   "time": 1798526470000,
+   "firstSeen": 1798526884575
+  },
+  {
+   "id": "b11e20916909f582",
+   "title": "홍영표 서광주세무서장 명예퇴임…\"동료 덕분에…행복한 공직자였다\"",
+   "link": "https://www.taxtimes.co.kr/news/article.html?no=278461",
+   "source": "한국세정신문",
+   "summary": "",
+   "time": 1798526420000,
+   "firstSeen": 1798526884575
+  },
+  {
+   "id": "b8608f93f1eaec49",
+   "title": "직장인 ‘유리지갑’ 보호 나선다…소득세 과표 상향·식대 비과세 확대",
+   "link": "https://www.intn.co.kr/news/articleView.html?idxno=3001316",
+   "source": "국세신문",
+   "summary": "",
+   "time": 1798526227000,
+   "firstSeen": 1798526884575
+  },
+  {
+   "id": "ad778a386247834a",
+   "title": "관세청, 서울세관에 무역지능범죄조사과 신설…6명 배치",
+   "link": "https://www.intn.co.kr/news/articleView.html?idxno=3001315",
+   "source": "국세신문",
+   "summary": "",
+   "time": 1798526103000,
+   "firstSeen": 1798526884575
+  },
   {
    "id": "3e01adf0e7b285cb",
    "title": "한국CPA세무사협회 공식 출범…\"회계·재정 투명성 높일 것\"",
