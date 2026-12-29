@@ -1,5 +1,6 @@
 // 휴대폰 배포용 사이트를 dist/에 만듭니다. GitHub Actions가 매시간 실행합니다.
-import { readFile, writeFile, mkdir, cp } from 'node:fs/promises';
+import { createHash } from 'node:crypto';
+import { readFile, readdir, writeFile, mkdir, cp } from 'node:fs/promises';
 import { SOURCES, CATEGORIES, OTHER } from '../lib/config.js';
 import { collect } from '../lib/collect.js';
 import { merge, group } from '../lib/news.js';
@@ -26,6 +27,14 @@ const updatedAt = allFailed ? old.updatedAt : Date.now();
 await mkdir(new URL('published/', root), { recursive: true });
 await writeFile(store, JSON.stringify({ updatedAt, articles }, null, 1));
 await cp(new URL('public/', root), dist, { recursive: true });
+
+// 앱 파일이 바뀌면 버전도 바뀌어, 설치된 앱이 스스로 새 버전을 받습니다.
+const hash = createHash('sha256');
+for (const f of (await readdir(new URL('public/', root))).sort()) hash.update(f).update(await readFile(new URL(`public/${f}`, root)));
+const sw = await readFile(new URL('public/sw.js', root), 'utf8');
+if (!sw.includes("'taxnews-dev'")) throw new Error('sw.js에서 버전 자리를 찾지 못함');
+await writeFile(new URL('sw.js', dist), sw.replace("'taxnews-dev'", `'taxnews-${hash.digest('hex').slice(0, 10)}'`));
+
 await writeFile(new URL('news.json', dist), JSON.stringify({
   updatedAt, failed, sourceCount: sources.length,
   categories: [...CATEGORIES, OTHER].map(({ id, name }) => ({ id, name })),

@@ -164,7 +164,12 @@ function today() {
 $('refresh').addEventListener('click', () => update('?force=1'));
 $('search').addEventListener('input', () => { limit = PAGE; if (data) renderList(); });
 $('more').addEventListener('click', () => { limit += PAGE; renderList(); });
-document.addEventListener('visibilitychange', () => { if (!document.hidden) { today(); update(); } });
+document.addEventListener('visibilitychange', () => {
+  if (document.hidden) return;
+  today();
+  update();
+  navigator.serviceWorker?.getRegistration().then((r) => r?.update()).catch(() => {}); // 앱 새 버전 확인
+});
 setInterval(() => { if (!document.hidden) { today(); update(); } }, 10 * 60 * 1000);
 
 // 앱 설치 안내
