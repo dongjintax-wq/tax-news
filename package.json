@@ -1,0 +1,9 @@
+{
+  "name": "tax-news-app",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "매일 업데이트되는 세무뉴스 앱",
+  "scripts": { "start": "node server.js --open", "build": "node scripts/build.js", "test": "node --test" },
+  "engines": { "node": ">=20" }
+}

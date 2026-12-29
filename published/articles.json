@@ -1,0 +1,1265 @@
+{
+ "updatedAt": 1798526108649,
+ "articles": [
+  {
+   "id": "3e01adf0e7b285cb",
+   "title": "한국CPA세무사협회 공식 출범…\"회계·재정 투명성 높일 것\"",
+   "link": "http://www.joseilbo.com/news/news_read.php?class=10&uid=582790",
+   "source": "조세일보",
+   "summary": "",
+   "time": 1798525952000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "fc1e7bb0eb452bd5",
+   "title": "국산 둔갑한 수출품, 이젠 AI로 자동 대조·수사한다",
+   "link": "https://www.taxtimes.co.kr/news/article.html?no=278464",
+   "source": "한국세정신문",
+   "summary": "",
+   "time": 1798525839000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "45725aa53cb7ff19",
+   "title": "관세청, 올해 무역기반 재정·금융범죄 4666억원 적발…22건 검거",
+   "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61767",
+   "source": "세정일보",
+   "summary": "",
+   "time": 1798525765000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "a5de436d6b5306e5",
+   "title": "수출입 가격 조작해 코스닥 부정 상장 들통",
+   "link": "https://www.taxtimes.co.kr/news/article.html?no=278456",
+   "source": "한국세정신문",
+   "summary": "",
+   "time": 1798525736000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "98004173ebc39774",
+   "title": "관세청, 올해 무역기반 재정·금융범죄 4천666억 적발",
+   "link": "https://www.taxtimes.co.kr/news/article.html?no=278454",
+   "source": "한국세정신문",
+   "summary": "",
+   "time": 1798525638000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "733279aef476b592",
+   "title": "소득세 '하위 2개' 과표구간 조정…식대 비과세 한도 20만원→25만원",
+   "link": "https://www.taxtimes.co.kr/news/article.html?no=278450",
+   "source": "한국세정신문",
+   "summary": "",
+   "time": 1798525513000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "76ffe6f19e493750",
+   "title": "결혼때 1.5억 물려받아도 95%는 세금 0원…\"부의 대물림 수단 아닌가\"",
+   "link": "https://www.taxtimes.co.kr/news/article.html?no=278462",
+   "source": "한국세정신문",
+   "summary": "",
+   "time": 1798525317000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "5f0781b8b13781ff",
+   "title": "어림잡아 넣은 ‘예상 비용’엔 취득세 못 물린다…감사원 “다시 계산해라”",
+   "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61771",
+   "source": "세정일보",
+   "summary": "",
+   "time": 1798524270000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "d7ca88d886cd9cef",
+   "title": "소득세 과표구간 조정 추진…靑 \"월급쟁이 유리지갑 보호\"",
+   "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61772",
+   "source": "세정일보",
+   "summary": "",
+   "time": 1798524186000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "c31d33b24aedeebe",
+   "title": "관세청, 올해 4666억원 규모 ‘무역기반 재정·금융범죄(TBFC)’ 검거",
+   "link": "https://www.intn.co.kr/news/articleView.html?idxno=3001293",
+   "source": "국세신문",
+   "summary": "",
+   "time": 1798524000000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "bee1f501ffa7ab15",
+   "title": "한세회, ‘2026 핵심 개정세법’ 발간…전 국민 무료 배포",
+   "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61770",
+   "source": "세정일보",
+   "summary": "",
+   "time": 1798523848000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "ba0057b3b66031f2",
+   "title": "김영기 제13대 김포세무서장 명예퇴임…37년 국세행정 감사와 존경 속 마침표",
+   "link": "https://www.tfmedia.co.kr/news/article.html?no=210197",
+   "source": "조세금융신문",
+   "summary": "",
+   "time": 1798523683000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "0cac85c4fbb392cd",
+   "title": "퇴임 전날까지 '꿀팁' 챙겨준 세무서장 \"내게 동료들은 햇살이었다\"",
+   "link": "http://www.joseilbo.com/news/news_read.php?class=7&uid=582785",
+   "source": "조세일보",
+   "summary": "",
+   "time": 1798523409000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "43ae5d4909d5bd4f",
+   "title": "농협금융은 왜 나중에?…금감원, CEO 인선 ‘봐주기’ 의혹 일축",
+   "link": "https://www.tfmedia.co.kr/news/article.html?no=210200",
+   "source": "조세금융신문",
+   "summary": "",
+   "time": 1798523228000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "0097a244b09a54c8",
+   "title": "[신간] 이종탁 서울세무사회장, '세무조사, 두려움에서 확신으로' 출간",
+   "link": "https://www.tfmedia.co.kr/news/article.html?no=210198",
+   "source": "조세금융신문",
+   "summary": "",
+   "time": 1798523081000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "a88c930cbaf7701a",
+   "title": "2026년 올해의 ‘인천공항세관인’ 및 ‘마약단속왕’ 선정",
+   "link": "https://www.intn.co.kr/news/articleView.html?idxno=3001306",
+   "source": "국세신문",
+   "summary": "",
+   "time": 1798522620000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "7336fbc5fe467946",
+   "title": "세무사회, 올해도 '핵심 개정세법' 가장 먼저 발간…무료 배포",
+   "link": "https://www.intn.co.kr/news/articleView.html?idxno=3001307",
+   "source": "국세신문",
+   "summary": "",
+   "time": 1798522347000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "b7610d6e5914ee24",
+   "title": "관세청, 2026 하반기 인공지능 전환(AX) 챌린지 개최",
+   "link": "https://www.intn.co.kr/news/articleView.html?idxno=3001304",
+   "source": "국세신문",
+   "summary": "",
+   "time": 1798522001000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "10a17c6d5b5bd69b",
+   "title": "빙그레, 유네스코 세계유산위원회 국가유산청장 표창 수상",
+   "link": "https://www.tfmedia.co.kr/news/article.html?no=210199",
+   "source": "조세금융신문",
+   "summary": "",
+   "time": 1798521266000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "5ac33c17940807c6",
+   "title": "홍영표 서광주세무서장, \"덕분에 행복했습니다. 앞으로 납세자 권익보호에 충실..\"",
+   "link": "https://www.intn.co.kr/news/articleView.html?idxno=3001303",
+   "source": "국세신문",
+   "summary": "",
+   "time": 1798520112000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "2fae99e70d7d21d2",
+   "title": "한국CPA세무사협회 출범…이영석 협회장 \"국민 신뢰받는 단체로 자리매김\"",
+   "link": "https://www.taxtimes.co.kr/news/article.html?no=278459",
+   "source": "한국세정신문",
+   "summary": "",
+   "time": 1798519481000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "e5de28892ac9a2a9",
+   "title": "억울한 세금 구제하고 위법한 과세에 제동…올해 빛난 조세심판 결정 5선",
+   "link": "https://www.intn.co.kr/news/articleView.html?idxno=3001300",
+   "source": "국세신문",
+   "summary": "",
+   "time": 1798519096000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "3245c65aa383c4ad",
+   "title": "건보공단, 8년간 '셀프 임금인상'…조세연도 검증 못해",
+   "link": "http://www.joseilbo.com/news/news_read.php?class=32&uid=582776",
+   "source": "조세일보",
+   "summary": "",
+   "time": 1798519076000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "39ed6846ad044b44",
+   "title": "'스마일맨' 이인우 명예퇴임…\"송파세무서는 싱그러운 햇살, 따뜻한 바람이었다\"",
+   "link": "https://www.taxtimes.co.kr/news/article.html?no=278458",
+   "source": "한국세정신문",
+   "summary": "",
+   "time": 1798518278000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "55db6b34b3b165ae",
+   "title": "중소기업 졸업 후에도 3년간 특별세액감면 적용",
+   "link": "http://www.joseilbo.com/news/news_read.php?class=7&uid=582766",
+   "source": "조세일보",
+   "summary": "",
+   "time": 1798513200000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "dd878fb97e28e30f",
+   "title": "세무사 수석 합격자 ‘AI 커닝’ 혼자 한 게 아니었나…경찰, 공범 여부 수사 확대",
+   "link": "https://www.intn.co.kr/news/articleView.html?idxno=3001299",
+   "source": "국세신문",
+   "summary": "",
+   "time": 1798512462000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "4cffd1073ab9daf4",
+   "title": "경찰, '세무사 수석' 여자친구 압수수색…부정행위 도운 혐의",
+   "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61768",
+   "source": "세정일보",
+   "summary": "",
+   "time": 1798510562000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "9f82f6146be6de3d",
+   "title": "한국CPA세무사협회, 28일 공식 발족",
+   "link": "https://www.intn.co.kr/news/articleView.html?idxno=3001296",
+   "source": "국세신문",
+   "summary": "",
+   "time": 1798510510000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "ffc4cacd65f720ef",
+   "title": "[관세 역사] “관세 못 거뒀을 뿐 통관은 했다”…‘초량해관’ 재조명",
+   "link": "https://www.tfmedia.co.kr/news/article.html?no=210196",
+   "source": "조세금융신문",
+   "summary": "",
+   "time": 1798509125000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "5af56cc08d8dac77",
+   "title": "가맹점 상생 강화…농심, 코코이찌방야 우수 매장 3곳 포상",
+   "link": "https://www.tfmedia.co.kr/news/article.html?no=210195",
+   "source": "조세금융신문",
+   "summary": "",
+   "time": 1798506899000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "666c6ea1be67e590",
+   "title": "기업들의 불안한 연말…체감경기 급랭, 자금조달도 19조 감소",
+   "link": "https://www.tfmedia.co.kr/news/article.html?no=210193",
+   "source": "조세금융신문",
+   "summary": "",
+   "time": 1798506473000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "3f0b17e125d53d4b",
+   "title": "반도건설, 고객 참여형 콘텐츠 통했다…온라인 구독자 39.2% 증가",
+   "link": "https://www.tfmedia.co.kr/news/article.html?no=210194",
+   "source": "조세금융신문",
+   "summary": "",
+   "time": 1798506358000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "ebe421bb2921873e",
+   "title": "\"혼인공제 2년, 세금 없이 넘어간 1억 이상 증여 최소 4조4천억\"",
+   "link": "https://www.intn.co.kr/news/articleView.html?idxno=3001287",
+   "source": "국세신문",
+   "summary": "",
+   "time": 1798506186000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "edbe2eb46f22aec9",
+   "title": "관세청, 서울세관에 ‘무역지능범죄조사과’ 신설…소속기관 정원 18명 증원",
+   "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61766",
+   "source": "세정일보",
+   "summary": "",
+   "time": 1798505880000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "0c7fc383b6ed43e6",
+   "title": "[기고]AI 세무대리, 고객의 장부를 누구에게 맡겼나",
+   "link": "https://www.taxtimes.co.kr/news/article.html?no=278446",
+   "source": "한국세정신문",
+   "summary": "",
+   "time": 1798505092000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "1eceb1c615f0782a",
+   "title": "한국세무사회, 국민연금공단과 '대국민 맞춤형 노후준비 지원' 업무협약",
+   "link": "https://www.taxtimes.co.kr/news/article.html?no=278445",
+   "source": "한국세정신문",
+   "summary": "",
+   "time": 1798504960000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "08cfe8c24250168f",
+   "title": "한국세무사회, 국민연금공단과 업무협약…국민의 노후준비 세무분야 지원",
+   "link": "https://www.intn.co.kr/news/articleView.html?idxno=3001286",
+   "source": "국세신문",
+   "summary": "",
+   "time": 1798504526000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "b61199111fc23d6c",
+   "title": "인천세무사회, 신축 회관 첫 회원교육부터 AI…세무업무 혁신의 새 출발",
+   "link": "https://www.tfmedia.co.kr/news/article.html?no=210179",
+   "source": "조세금융신문",
+   "summary": "",
+   "time": 1798504459000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "5fd01b1c05c660c6",
+   "title": "[현장] 김태수 동대문세무서장 명예퇴임…34년 국세행정 마무리",
+   "link": "https://www.tfmedia.co.kr/news/article.html?no=210178",
+   "source": "조세금융신문",
+   "summary": "",
+   "time": 1798504197000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "0a9de9df2a4d2267",
+   "title": "'1조원대' 오라클 조세소송…\"거래 전 과정 살펴 과세해야\"",
+   "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61764",
+   "source": "세정일보",
+   "summary": "",
+   "time": 1798502574000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "e119b560906daae0",
+   "title": "[이봉구의 세무맛집] “비정기 세무조사 대상입니다”",
+   "link": "https://www.tfmedia.co.kr/news/article.html?no=210153",
+   "source": "조세금융신문",
+   "summary": "",
+   "time": 1798502373000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "1afe17a35df5e551",
+   "title": "‘시설·직원 없이’ 혼자 하는 유튜버…법원 “창업 세금 감면 못 받아”",
+   "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61753",
+   "source": "세정일보",
+   "summary": "",
+   "time": 1798502094000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "75f018e1dfabfbf9",
+   "title": "혼인·출산 증여공제 2년…세금 없이 이전된 1억 이상 재산 4.4조원",
+   "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61763",
+   "source": "세정일보",
+   "summary": "",
+   "time": 1798501980000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "36ae1d689039bbef",
+   "title": "[세미콜론] 세무플랫폼 국세청 행정지도, ‘문제 해결’인가 ‘제도권 편입’인가",
+   "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61758",
+   "source": "세정일보",
+   "summary": "",
+   "time": 1798501578000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "fb3a125a70a7dda1",
+   "title": "오세희 의원, 소상공인 부가세 부담 낮춘다…",
+   "link": "https://www.intn.co.kr/news/articleView.html?idxno=3001278",
+   "source": "국세신문",
+   "summary": "",
+   "time": 1798501549000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "e862a3509174e6cb",
+   "title": "안덕수 국세청장, 신임 서기관 41명에 당부…“승진은 더 큰 책임의 시작”",
+   "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61759",
+   "source": "세정일보",
+   "summary": "",
+   "time": 1798499187000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "66d10cbadff5c3a1",
+   "title": "[예규‧판례] 대법 \"법관 기피신청 중 진행한 재판은 효력 없어\"",
+   "link": "https://www.tfmedia.co.kr/news/article.html?no=210183",
+   "source": "조세금융신문",
+   "summary": "",
+   "time": 1798498800000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "42b3fd63cc37e0c0",
+   "title": "[절세가인] 높아진 ‘가업상속공제 요건’…“6월 말까지 사전증여 서둘러야”",
+   "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61760",
+   "source": "세정일보",
+   "summary": "",
+   "time": 1798497952000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "c8e575bd36fac13c",
+   "title": "FIU, 10개 업권 망라 자금세탁방지 제재사례 100건 공개",
+   "link": "https://www.tfmedia.co.kr/news/article.html?no=210191",
+   "source": "조세금융신문",
+   "summary": "",
+   "time": 1798494309000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "1b29c7ed530766ea",
+   "title": "뉴욕증시, 기술주 약세·美쿠바 공습여파에 하락…나스닥 0.4%↓",
+   "link": "https://www.tfmedia.co.kr/news/article.html?no=210190",
+   "source": "조세금융신문",
+   "summary": "",
+   "time": 1798493012000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "f634a6826670dd45",
+   "title": "이창동 '가능한 사랑' 조지아영화비평가協에서도 국제영화상 수상",
+   "link": "https://www.tfmedia.co.kr/news/article.html?no=210189",
+   "source": "조세금융신문",
+   "summary": "",
+   "time": 1798485065000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "815720e23a27bcd6",
+   "title": "美 11월 상품 무역적자 사상 최대…AI 설비투자 영향",
+   "link": "https://www.tfmedia.co.kr/news/article.html?no=210186",
+   "source": "조세금융신문",
+   "summary": "",
+   "time": 1798483633000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "c9afc28acff792cc",
+   "title": "장상기 시의원, 공익제보 보상금 신청 기준 정립…관련 조례 개정안 본회의 통과!",
+   "link": "https://www.tfmedia.co.kr/news/article.html?no=210182",
+   "source": "조세금융신문",
+   "summary": "",
+   "time": 1798452735000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "2ed1815a93900f37",
+   "title": "iM금융지주 차기 회장 후보에 황병우 현 회장...\"우수한 경영관리 능력\"",
+   "link": "https://www.tfmedia.co.kr/news/article.html?no=210185",
+   "source": "조세금융신문",
+   "summary": "",
+   "time": 1798452243000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "ce2409b5fbcbd91f",
+   "title": "정용진 회장 \"신세계그룹, 2027년 주주 친화 기업으로 거듭날 것\"",
+   "link": "https://www.tfmedia.co.kr/news/article.html?no=210177",
+   "source": "조세금융신문",
+   "summary": "",
+   "time": 1798451799000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "3a2f0401663cf33b",
+   "title": "김현우 시의원 “촘촘한 보육망, 아이 키우기 좋은 서울의 시작입니다”",
+   "link": "https://www.tfmedia.co.kr/news/article.html?no=210180",
+   "source": "조세금융신문",
+   "summary": "",
+   "time": 1798449320000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "c645add8a179c2d3",
+   "title": "국민 눈물 닦아주고 억울함 해소한 올해 최고의 심판결정은?",
+   "link": "https://www.taxtimes.co.kr/news/article.html?no=278444",
+   "source": "한국세정신문",
+   "summary": "",
+   "time": 1798447814000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "2d317dc64f092329",
+   "title": "조세심판원, 개혁 성과 점검…국민이 뽑은 2026년 우수심판례 5건 공개",
+   "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61757",
+   "source": "세정일보",
+   "summary": "",
+   "time": 1798446708000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "703a250a3262a598",
+   "title": "[이슈체크] 세금도 당사자 간 절충 가능하다? 조세심판원, 조정 권한 부여 논란",
+   "link": "https://www.tfmedia.co.kr/news/article.html?no=210175",
+   "source": "조세금융신문",
+   "summary": "",
+   "time": 1798446603000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "4e0b4359575df571",
+   "title": "조세심판원, 내년에는 AI로 청구이유서 작성한다…비상임심판관 최대 70명 확대",
+   "link": "https://www.tfmedia.co.kr/news/article.html?no=210169",
+   "source": "조세금융신문",
+   "summary": "",
+   "time": 1798446601000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "88aca37e291a0367",
+   "title": "조세심판원, 비상임심판관 랜덤제 ‘공정성 제고’…억울한 세금 풀어준 심판례 공개",
+   "link": "https://www.tfmedia.co.kr/news/article.html?no=210166",
+   "source": "조세금융신문",
+   "summary": "",
+   "time": 1798446600000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "eda4ea85f5f5b2ba",
+   "title": "조세심판원, 사건처리건수 두 배 늘었는데…인원은 18년간 14명 증가가 고작",
+   "link": "https://www.tfmedia.co.kr/news/article.html?no=210174",
+   "source": "조세금융신문",
+   "summary": "",
+   "time": 1798444862000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "2221ca6d9ca2493d",
+   "title": "[보험분쟁 실록] 퇴직하면 끊기는 단체실손…개인실손으로 전환하려면",
+   "link": "https://www.tfmedia.co.kr/news/article.html?no=210172",
+   "source": "조세금융신문",
+   "summary": "",
+   "time": 1798443829000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "0d2f7f29850512de",
+   "title": "허윤철 한국인터넷신문협회 사무총장, 문체부 장관 표창 수상",
+   "link": "https://www.tfmedia.co.kr/news/article.html?no=210173",
+   "source": "조세금융신문",
+   "summary": "",
+   "time": 1798443447000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "14573903a714f880",
+   "title": "\"조세심판원, 소액사건 한정 조정제도 도입 필요\"",
+   "link": "https://www.taxtimes.co.kr/news/article.html?no=278442",
+   "source": "한국세정신문",
+   "summary": "",
+   "time": 1798443109000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "b0627e4a812210b2",
+   "title": "“회계사 이해충돌 입법 철회!”…백승수 한국세무사고시회 상임이사, 국회 앞 1인 시위",
+   "link": "https://www.intn.co.kr/news/articleView.html?idxno=3001282",
+   "source": "국세신문",
+   "summary": "",
+   "time": 1798442112000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "23a75885de1cc74c",
+   "title": "공정위, 쿠팡 본사 현장조사 실시…동일인 지정 관련 자료 확보",
+   "link": "https://www.tfmedia.co.kr/news/article.html?no=210171",
+   "source": "조세금융신문",
+   "summary": "",
+   "time": 1798441479000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "9211e728db3f81e9",
+   "title": "매일유업, 독거 어르신 ‘우유안부’ 캠페인 전개...개인후원 독려",
+   "link": "https://www.tfmedia.co.kr/news/article.html?no=210170",
+   "source": "조세금융신문",
+   "summary": "",
+   "time": 1798441247000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "65eebfc037cd2b53",
+   "title": "\"널찍하고 쾌적하네\"… 인천지방세무사회 회원들, 신축회관 첫 교육에 '만족감'↑",
+   "link": "https://www.intn.co.kr/news/articleView.html?idxno=3001277",
+   "source": "국세신문",
+   "summary": "",
+   "time": 1798441205000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "b335bae730fe72fd",
+   "title": "인천지방세무사회 신축회관 교육장 첫 프로그램, 성황리 조기 마감",
+   "link": "https://www.taxtimes.co.kr/news/article.html?no=278441",
+   "source": "한국세정신문",
+   "summary": "",
+   "time": 1798440884000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "3e526059fcd92dc2",
+   "title": "김경우 시의원 \"서울 시민 중심의 촘촘한 통합돌봄 체계 구축 강조\"",
+   "link": "https://www.tfmedia.co.kr/news/article.html?no=210181",
+   "source": "조세금융신문",
+   "summary": "",
+   "time": 1798440373000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "0f31169c2c6e4a80",
+   "title": "세금 7억원 안 내고 아내에게 8천만원 보낸 남편…법원 “세금 회피 꼼수”",
+   "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61751",
+   "source": "세정일보",
+   "summary": "",
+   "time": 1798440350000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "22dfefff4c32594a",
+   "title": "인천지방세무사회, 신축 회관서 첫 회원교육…‘AI 업무혁신’ 호응",
+   "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61750",
+   "source": "세정일보",
+   "summary": "",
+   "time": 1798440134000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "6c8183b25133d2b6",
+   "title": "DL이앤씨, ‘e편한세상 센텀 리버루체’ 분양…금융 혜택으로 실수요자 공략",
+   "link": "https://www.tfmedia.co.kr/news/article.html?no=210168",
+   "source": "조세금융신문",
+   "summary": "",
+   "time": 1798437730000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "ea3e378874adf228",
+   "title": "고액체납자 해외징수 새장 열었다…중부국세청, 우수공무원 시상",
+   "link": "https://www.tfmedia.co.kr/news/article.html?no=210167",
+   "source": "조세금융신문",
+   "summary": "",
+   "time": 1798436550000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "ae9768635dc9cb2a",
+   "title": "조세심판원 재산신고 대상 '4급→7급' 확대 추진",
+   "link": "https://www.taxtimes.co.kr/news/article.html?no=278440",
+   "source": "한국세정신문",
+   "summary": "",
+   "time": 1798436161000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "92b82db0c6c4a65c",
+   "title": "이상길 조세심판원장 \"조세심판 개혁, 국민·납세자와 함께 하는 것\"",
+   "link": "https://www.taxtimes.co.kr/news/article.html?no=278439",
+   "source": "한국세정신문",
+   "summary": "",
+   "time": 1798436104000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "64799eef796ef946",
+   "title": "더존비즈온, 전국 16개 지역서 AI 기반 연말정산 집중 교육 실시",
+   "link": "https://www.intn.co.kr/news/articleView.html?idxno=3001275",
+   "source": "국세신문",
+   "summary": "",
+   "time": 1798435562000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "7b0a2b4c72816fb3",
+   "title": "‘주가 누르기’ 방지 상속·증여세법시행령 개정안 마련....“속도 낸다”",
+   "link": "https://www.intn.co.kr/news/articleView.html?idxno=3001273",
+   "source": "국세신문",
+   "summary": "",
+   "time": 1798434655000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "a9c2f54a027bd176",
+   "title": "중부지방국세청, 낡은 제도 고치고 행정의 변화 이끌다",
+   "link": "https://www.intn.co.kr/news/articleView.html?idxno=3001271",
+   "source": "국세신문",
+   "summary": "",
+   "time": 1798433569000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "65560c83b3ac7ad4",
+   "title": "하동순 한국세무사회 여성세무사위원장 국회 앞 1인 시위",
+   "link": "https://www.taxtimes.co.kr/news/article.html?no=278437",
+   "source": "한국세정신문",
+   "summary": "",
+   "time": 1798432489000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "aea8ff6c58e66639",
+   "title": "[김용태 교수의 관세 이야기] 상호 존중의 파트너십, 검사의 ‘지도·조언’ ⓷",
+   "link": "https://www.tfmedia.co.kr/news/article.html?no=210162",
+   "source": "조세금융신문",
+   "summary": "",
+   "time": 1798432191000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "d0b272b9fbbf00a6",
+   "title": "이광섭 성동세무서장 명예퇴임…\"그동안 받은 은혜와 사랑, 베풀면서 살 것\"",
+   "link": "https://www.taxtimes.co.kr/news/article.html?no=278425",
+   "source": "한국세정신문",
+   "summary": "",
+   "time": 1798432079000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "fa7bf6d676bfe402",
+   "title": "더존비즈온, '위하고' 고객 대상 연말정산 교육 실시",
+   "link": "https://www.tfmedia.co.kr/news/article.html?no=210163",
+   "source": "조세금융신문",
+   "summary": "",
+   "time": 1798431933000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "c1a91b395703c08a",
+   "title": "경찰, ‘관세사 시험 수석 합격자’ 부정행위 의혹 포렌식 착수",
+   "link": "https://www.tfmedia.co.kr/news/article.html?no=210164",
+   "source": "조세금융신문",
+   "summary": "",
+   "time": 1798431852000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "c44cc036f6a9d29e",
+   "title": "함저협, AI 활용 음악 등록 기준 마련…“AI 기업도 학습곡 공개해야”",
+   "link": "https://www.tfmedia.co.kr/news/article.html?no=210161",
+   "source": "조세금융신문",
+   "summary": "",
+   "time": 1798429035000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "8dd600cb727a7f07",
+   "title": "외국인 근로자도 연말정산합니다…“단일세율·기술자 감면 등 꼼꼼히 챙겨야”",
+   "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61735",
+   "source": "세정일보",
+   "summary": "",
+   "time": 1798426830000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "46bb8b1522b59908",
+   "title": "[FAQ] 외국인 연말정산 관련 자주 하는 질문과 답변",
+   "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61733",
+   "source": "세정일보",
+   "summary": "",
+   "time": 1798426830000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "bc108db948ea1fd5",
+   "title": "외국인 연말정산 19% 단일세율 '득(得)일까 실(失)일까?'",
+   "link": "https://www.taxtimes.co.kr/news/article.html?no=278421",
+   "source": "한국세정신문",
+   "summary": "",
+   "time": 1798426802000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "a5c75231f066c83f",
+   "title": "[Q&A] 외국인 연말정산",
+   "link": "https://www.intn.co.kr/news/articleView.html?idxno=3001267",
+   "source": "국세신문",
+   "summary": "",
+   "time": 1798426800000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "d00b59415d7a9d74",
+   "title": "국세청, 외국인 근로자 연말정산 주요 공제·감면 혜택 등 안내",
+   "link": "https://www.intn.co.kr/news/articleView.html?idxno=3001266",
+   "source": "국세신문",
+   "summary": "",
+   "time": 1798426800000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "8c56d36d328659eb",
+   "title": "70만 외국인 근로자도 놓칠 수 없는 연말정산",
+   "link": "https://www.taxtimes.co.kr/news/article.html?no=278422",
+   "source": "한국세정신문",
+   "summary": "",
+   "time": 1798426800000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "9953d599ba860fc3",
+   "title": "70만 외국인 근로자 연말정산 받으세요…스톡옵션 등 행사이익도 정산 대상",
+   "link": "https://www.tfmedia.co.kr/news/article.html?no=210156",
+   "source": "조세금융신문",
+   "summary": "",
+   "time": 1798426800000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "ece346e46f520b52",
+   "title": "중부지방국세청, 낡은 제도 고치고 행정 변화 이끈다",
+   "link": "https://www.taxtimes.co.kr/news/article.html?no=278432",
+   "source": "한국세정신문",
+   "summary": "",
+   "time": 1798425744000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "9d7d486036274c40",
+   "title": "[신간] 김용태·이명구 공저 ‘관세수사와 형사법’ 출간",
+   "link": "https://www.tfmedia.co.kr/news/article.html?no=210154",
+   "source": "조세금융신문",
+   "summary": "",
+   "time": 1798425272000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "108b7f8ad0604628",
+   "title": "회계전문가들, ‘AI 변동성’에 4분기 경기위축 전망…개선폭도 크게 제한",
+   "link": "https://www.tfmedia.co.kr/news/article.html?no=210155",
+   "source": "조세금융신문",
+   "summary": "",
+   "time": 1798424597000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "1dea14d2d0ed31b0",
+   "title": "하동순 세무사회 여성세무사위원장, '회계사 이해충돌 법안 철회' 촉구",
+   "link": "https://www.tfmedia.co.kr/news/article.html?no=210152",
+   "source": "조세금융신문",
+   "summary": "",
+   "time": 1798423631000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "7668444ecf72bb93",
+   "title": "세무법인HKL '稅相 읽기'(78) “인적·물적 설비와 업무의 실질적 귀속 없는데 '본점 사업용 부동산' 판단, 취득세 중과는 잘못”",
+   "link": "https://www.intn.co.kr/news/articleView.html?idxno=3001263",
+   "source": "국세신문",
+   "summary": "",
+   "time": 1798423345000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "3d872c0569846e73",
+   "title": "[예규·판례] ‘감면 재검토’가 ‘감면 불가’라고?…총기 부품 관세 공방",
+   "link": "https://www.tfmedia.co.kr/news/article.html?no=210151",
+   "source": "조세금융신문",
+   "summary": "",
+   "time": 1798421832000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "ebf50b63c55ae9ee",
+   "title": "더존비즈온, 위하고 고객 대상 연말정산 집중교육…전국 16개 지역서",
+   "link": "https://www.taxtimes.co.kr/news/article.html?no=278434",
+   "source": "한국세정신문",
+   "summary": "",
+   "time": 1798421505000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "2f1af8a9ca54c997",
+   "title": "관세청, 국세청·지자체와 전국 첫 합동수색…3억원 체납액 정리",
+   "link": "https://www.tfmedia.co.kr/news/article.html?no=210148",
+   "source": "조세금융신문",
+   "summary": "",
+   "time": 1798421486000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "1f18a59468c0eda5",
+   "title": "(동영상) 대법 \"변론 끝났다고 변호인 기록 열람·복사 허용 안하면 위법\"",
+   "link": "https://www.tfmedia.co.kr/news/article.html?no=210150",
+   "source": "조세금융신문",
+   "summary": "",
+   "time": 1798421337000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "dd27d14a12dc1b6b",
+   "title": "재경부 정책 MVP 대상 '청년 일자리 대책 마련'",
+   "link": "https://www.taxtimes.co.kr/news/article.html?no=278431",
+   "source": "한국세정신문",
+   "summary": "",
+   "time": 1798420042000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "e7e9f3f4c82b7857",
+   "title": "권대영 재경부 1차관 \"주가누르기 방지 제도 제외요건, 납세자 반증 인정사유 엄격하게\"",
+   "link": "https://www.taxtimes.co.kr/news/article.html?no=278428",
+   "source": "한국세정신문",
+   "summary": "",
+   "time": 1798419773000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "a42c8400c8d2dd3d",
+   "title": "2차 납세의무자 가택수색하자 명품시계·다이아몬드 반지 우르르",
+   "link": "https://www.taxtimes.co.kr/news/article.html?no=278430",
+   "source": "한국세정신문",
+   "summary": "",
+   "time": 1798419090000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "a0413bb03aea534b",
+   "title": "관세·국세·지방세 체납자, 징수기관 합동 가택수색 받는다",
+   "link": "https://www.taxtimes.co.kr/news/article.html?no=278429",
+   "source": "한국세정신문",
+   "summary": "",
+   "time": 1798418872000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "f922478b8a77ca9a",
+   "title": "하동순 세무사 \"회계사 이해충돌 입법 철회!\"…국회 앞 1인 시위",
+   "link": "https://www.intn.co.kr/news/articleView.html?idxno=3001258",
+   "source": "국세신문",
+   "summary": "",
+   "time": 1798418574000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "5e67a4344fbc0dd5",
+   "title": "관세청, 국세청·지자체와 체납징수 공조…은닉재산 2.3억 압류·7천만원 현장 징수",
+   "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61743",
+   "source": "세정일보",
+   "summary": "",
+   "time": 1798417809000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "262640a5a751a1ed",
+   "title": "문진석 의원 \"밀수출입죄 벌금, 물품가액 5배로\"",
+   "link": "https://www.taxtimes.co.kr/news/article.html?no=278427",
+   "source": "한국세정신문",
+   "summary": "",
+   "time": 1798417310000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "b401489c517f0765",
+   "title": "[전문가 칼럼] A2O, 모두가 짧아질 때, 이수만은 다시 길어졌다",
+   "link": "https://www.tfmedia.co.kr/news/article.html?no=209682",
+   "source": "조세금융신문",
+   "summary": "",
+   "time": 1798416592000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "26fe16330af33780",
+   "title": "[동정]한국세무학회, 내달 9일 개정세법해설 워크숍·정기총회",
+   "link": "https://www.taxtimes.co.kr/news/article.html?no=278426",
+   "source": "한국세정신문",
+   "summary": "",
+   "time": 1798415609000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "273f4cc0d75c202d",
+   "title": "삼성전자, 새해 첫날부터 세일 페스타…스마트폰·PC 등 최대 700만원 혜택",
+   "link": "https://www.tfmedia.co.kr/news/article.html?no=210149",
+   "source": "조세금융신문",
+   "summary": "",
+   "time": 1798415119000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "5a0d1c127a22f6d8",
+   "title": "두산그룹 박정원 회장, 이웃사랑 성금 20억원 기부...누적 성금 598억원",
+   "link": "https://www.tfmedia.co.kr/news/article.html?no=210147",
+   "source": "조세금융신문",
+   "summary": "",
+   "time": 1798414326000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "bb088eb4e769430b",
+   "title": "[인터뷰] “세무조사부터 형사재판까지 한 번에”…김종근 변호사의 ‘원스톱’의 힘",
+   "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61730",
+   "source": "세정일보",
+   "summary": "",
+   "time": 1798414114000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "a3fcd88f75a6458a",
+   "title": "국세청, 과세정보 무단 반출 감시 강화…퇴직 예정자도 상시 점검",
+   "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61741",
+   "source": "세정일보",
+   "summary": "",
+   "time": 1798413996000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "da8e455a196f949a",
+   "title": "[세리포트] 국세청의 선심 ‘세정지원’…세수(稅收)따라 ‘널뛰기’",
+   "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61734",
+   "source": "세정일보",
+   "summary": "",
+   "time": 1798413950000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "adf0fd2e5fa5f9db",
+   "title": "②베트남 현지서 날아 온 '한국관세사회 감사 편지'",
+   "link": "https://www.taxtimes.co.kr/news/article.html?no=278399",
+   "source": "한국세정신문",
+   "summary": "",
+   "time": 1798413032000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "0327977007e2d5e3",
+   "title": "한국은 미국과의 관세 협상에서 무엇을 지켜야 하는가?",
+   "link": "https://www.taxtimes.co.kr/news/article.html?no=278351",
+   "source": "한국세정신문",
+   "summary": "",
+   "time": 1798412400000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "2900370e94672057",
+   "title": "[판세] 10년의 제척기간 적용되는 구 국기법 ‘사기나 그 밖의 부정한 행위’의 요건",
+   "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61336",
+   "source": "세정일보",
+   "summary": "",
+   "time": 1798410465000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "6461fa1af9a8d105",
+   "title": "[절세톡톡] 주택연금과 금융재산상속공제",
+   "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61736",
+   "source": "세정일보",
+   "summary": "",
+   "time": 1798410381000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "d25cc1801c9be213",
+   "title": "플랫폼세무사회, 퇴근 전 자료수집 예약하고…출근 후 확인·신고하면 끝",
+   "link": "https://www.taxtimes.co.kr/news/article.html?no=278423",
+   "source": "한국세정신문",
+   "summary": "",
+   "time": 1798359621000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "6cc36e59696b002e",
+   "title": "휴대품 세관신고 웹 해킹으로 86만명 여행자 정보 노출 추정",
+   "link": "https://www.taxtimes.co.kr/news/article.html?no=278420",
+   "source": "한국세정신문",
+   "summary": "",
+   "time": 1798266934000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "02332f4865b99554",
+   "title": "김종양, 공인중개사도 임대인 동의 없이 미납지방세 열람…법 개정 추진",
+   "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61740",
+   "source": "세정일보",
+   "summary": "",
+   "time": 1798199976000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "5ef6a639a30f576e",
+   "title": "관세청 여행자 세관신고 웹 해킹…86만명 개인정보 노출된 듯",
+   "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61739",
+   "source": "세정일보",
+   "summary": "",
+   "time": 1798197676000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "51dafbec23c60712",
+   "title": "[클라세] 고용·투자 세무조사 제외, 일률적 홍보 대신 ‘대상자 엄선’으로 신뢰 높이자",
+   "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61725",
+   "source": "세정일보",
+   "summary": "",
+   "time": 1798153296000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "7ab8cc4fb27c9eb1",
+   "title": "서울지방세무사회, 장애인 복지시설 3년째 위문공연…성금도 전달",
+   "link": "https://www.taxtimes.co.kr/news/article.html?no=278419",
+   "source": "한국세정신문",
+   "summary": "",
+   "time": 1798092519000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "1ae3907f21dcf505",
+   "title": "연말정산 절세 기회…20만원 고향사랑기부시 20만4천원 혜택받아",
+   "link": "https://www.taxtimes.co.kr/news/article.html?no=278418",
+   "source": "한국세정신문",
+   "summary": "",
+   "time": 1798090974000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "656f24aef52bc902",
+   "title": "서울세무사회, 임마누엘집 찾아 위문공연…성금 200만원 전달",
+   "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61732",
+   "source": "세정일보",
+   "summary": "",
+   "time": 1798090675000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "2d022ee1d67bd102",
+   "title": "[기고]관세법 개정에 따른 '관세 성실신고 확인제도' 시행 의의는?",
+   "link": "https://www.taxtimes.co.kr/news/article.html?no=278414",
+   "source": "한국세정신문",
+   "summary": "",
+   "time": 1798086380000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "063e4c913b9c8e29",
+   "title": "국세청, 호우·강풍 피해 서귀포 특별재난지역 2년간 세무조사 유예",
+   "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61729",
+   "source": "세정일보",
+   "summary": "",
+   "time": 1798081231000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "f4e7cc95c82f7369",
+   "title": "호우 피해 제주도 납세자, 최대 2년간 신고납부 기한 연장",
+   "link": "https://www.taxtimes.co.kr/news/article.html?no=278412",
+   "source": "한국세정신문",
+   "summary": "",
+   "time": 1798081200000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "7d0bd9d6340eafec",
+   "title": "국세청, 2년 임기 ‘국세심사위 민간위원’ 모집…`27년 1월 15일까지 접수",
+   "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61728",
+   "source": "세정일보",
+   "summary": "",
+   "time": 1798078046000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "2040bd2d300a82e4",
+   "title": "국세청, 조세소송 대응 담당 6급 송무전문가 공개 모집",
+   "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61727",
+   "source": "세정일보",
+   "summary": "",
+   "time": 1798077897000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "be9d827faaaf685f",
+   "title": "국세청장 직속 홍보 ‘온라인 소통팀’…대변인실→세정홍보과로 이관 ‘SNS 홍보’ 강화",
+   "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61726",
+   "source": "세정일보",
+   "summary": "",
+   "time": 1798077732000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "0dbbae60d6833e6c",
+   "title": "‘중부청 체납추적팀의 활약’…해외 파산절차 직접 뛰어들어 ‘380억 확보’",
+   "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61717",
+   "source": "세정일보",
+   "summary": "",
+   "time": 1798074191000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "cb4ba9e82641039c",
+   "title": "한국관세사회, 연말 맞아 취약계층 어르신에 복지기금 전달",
+   "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61723",
+   "source": "세정일보",
+   "summary": "",
+   "time": 1798070720000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "7317be9ae84a33e7",
+   "title": "국세청, 민생체감 세정혁신 국민자문단 100명 모집",
+   "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61721",
+   "source": "세정일보",
+   "summary": "",
+   "time": 1798070122000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "f8c5f21e2a78d877",
+   "title": "이철훈 대구본부세관장 퇴임…“사랑하는 사람들이 좋은 관세행정 만들어 갈 것”",
+   "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61720",
+   "source": "세정일보",
+   "summary": "",
+   "time": 1798069929000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "5b86b6a71f48e61a",
+   "title": "국세청의 재외동포 세무상담 ‘환율 안정’ 청사진…실적은 설명회 34차례뿐?",
+   "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61718",
+   "source": "세정일보",
+   "summary": "",
+   "time": 1798067915000,
+   "firstSeen": 1798526108648
+  },
+  {
+   "id": "8434296d7e9d1543",
+   "title": "[기고] AI 플랫폼 시대, 청년 세무사 보호를 위한 제도적 과제",
+   "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61684",
+   "source": "세정일보",
+   "summary": "",
+   "time": 1798066519000,
+   "firstSeen": 1798526108648
+  }
+ ]
+}
