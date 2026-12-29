@@ -1,6 +1,15 @@
 {
- "updatedAt": 1798527467286,
+ "updatedAt": 1798527822887,
  "articles": [
+  {
+   "id": "f2ae464849fc8205",
+   "title": "세관 직원들이 직접 만든 AI 도구…올 하반기 최우수상은 무엇?",
+   "link": "http://www.joseilbo.com/news/news_read.php?class=8&uid=582796",
+   "source": "조세일보",
+   "summary": "",
+   "time": 1798527154000,
+   "firstSeen": 1798527822886
+  },
   {
    "id": "9a38cd28acdf017e",
    "title": "대형 금융사가 포착한 해킹 정보, 중소형 금융사도 실시간으로 본다",
