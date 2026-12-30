@@ -1,6 +1,330 @@
 {
- "updatedAt": 1798598455272,
+ "updatedAt": 1798627159284,
  "articles": [
+  {
+   "id": "83747951bd085210",
+   "title": "마약범죄 근절에 범정부 역량 결집…210명 규모 합수본 출범",
+   "link": "http://www.joseilbo.com/news/news_read.php?class=32&uid=582895",
+   "source": "조세일보",
+   "summary": "",
+   "time": 1798626553000,
+   "firstSeen": 1798627159283
+  },
+  {
+   "id": "e2fb5e1713a3f125",
+   "title": "[인사] 관세청 고위공무원 나급 전보(5명)",
+   "link": "http://www.joseilbo.com/news/news_read.php?class=8&uid=582894",
+   "source": "조세일보",
+   "summary": "",
+   "time": 1798623000000,
+   "firstSeen": 1798627159283
+  },
+  {
+   "id": "8d4a9b4140ccf5e8",
+   "title": "한세회, AI 대응 상설조직 신설…검증·책임 중심 새 업역 발굴",
+   "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61801",
+   "source": "세정일보",
+   "summary": "",
+   "time": 1798619761000,
+   "firstSeen": 1798627159283
+  },
+  {
+   "id": "b2bb055745b41fbf",
+   "title": "세금 납부 회피하면 압류 유지⋯골드바 외화 직접 매각",
+   "link": "http://www.joseilbo.com/news/news_read.php?class=7&uid=582889",
+   "source": "조세일보",
+   "summary": "",
+   "time": 1798617600000,
+   "firstSeen": 1798627159283
+  },
+  {
+   "id": "d7d4dae29b84d47d",
+   "title": "'AI 시대 세무사의 앞날은?'…한국세무사회, 대응 전략 토론회",
+   "link": "https://www.intn.co.kr/news/articleView.html?idxno=3001362",
+   "source": "국세신문",
+   "summary": "",
+   "time": 1798617551000,
+   "firstSeen": 1798627159283
+  },
+  {
+   "id": "0c23e09722ad8986",
+   "title": "이상길 조세심판원장 퇴임…“단, 한건의 사건이라도 청렴·투명 원칙 지켜달라” 당부",
+   "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61791",
+   "source": "세정일보",
+   "summary": "",
+   "time": 1798617527000,
+   "firstSeen": 1798627159283
+  },
+  {
+   "id": "f409750f08f61d57",
+   "title": "'올해의 관세인' 포함 우수 성과 직원 포상…마약·무역범죄 적발",
+   "link": "http://www.joseilbo.com/news/news_read.php?class=8&uid=582888",
+   "source": "조세일보",
+   "summary": "",
+   "time": 1798617256000,
+   "firstSeen": 1798627159283
+  },
+  {
+   "id": "339709781c9d7905",
+   "title": "황지환 세무사, 국회 앞 시위…\"회계사 이해충돌 입법 철회하라!\"",
+   "link": "https://www.intn.co.kr/news/articleView.html?idxno=3001360",
+   "source": "국세신문",
+   "summary": "",
+   "time": 1798616126000,
+   "firstSeen": 1798627159283
+  },
+  {
+   "id": "7a94ec0978e90e6f",
+   "title": "올해의 관세인에 안진우 사무관…N차 감시단속체계 재설계",
+   "link": "https://www.taxtimes.co.kr/news/article.html?no=278496",
+   "source": "한국세정신문",
+   "summary": "",
+   "time": 1798616079000,
+   "firstSeen": 1798627159283
+  },
+  {
+   "id": "387ce01a848a5a93",
+   "title": "`26년 올해의 관세인에 ‘안진우 사무관’ 선정…관세국경 ‘마약 감시체계 재설계, 밀반입 차단’ 공로",
+   "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61797",
+   "source": "세정일보",
+   "summary": "",
+   "time": 1798615662000,
+   "firstSeen": 1798627159283
+  },
+  {
+   "id": "85c5d5764b14e1c0",
+   "title": "세무사회, ‘플랫폼세무사회·CTA 양도·CTA TaxDB’ 잇따라 시연",
+   "link": "https://www.intn.co.kr/news/articleView.html?idxno=3001355",
+   "source": "국세신문",
+   "summary": "",
+   "time": 1798615388000,
+   "firstSeen": 1798627159283
+  },
+  {
+   "id": "a8fa81178391a177",
+   "title": "'플랫폼세무사회·CTA 양도·CTA TaxDB'로 세무사 직무 혁신 가속화",
+   "link": "https://www.taxtimes.co.kr/news/article.html?no=278493",
+   "source": "한국세정신문",
+   "summary": "",
+   "time": 1798615243000,
+   "firstSeen": 1798627159283
+  },
+  {
+   "id": "f2d2db582459c422",
+   "title": "세무사회, 내년 AI 대응 상설조직 구성…세무사 직역 확대 추진",
+   "link": "http://www.joseilbo.com/news/news_read.php?class=10&uid=582883",
+   "source": "조세일보",
+   "summary": "",
+   "time": 1798615200000,
+   "firstSeen": 1798627159283
+  },
+  {
+   "id": "fc4f057a27181ce6",
+   "title": "이상길 조세심판원장 퇴임…\"법령의 행간에 담긴 정의 읽어내는 것은 사람의 몫\"",
+   "link": "http://www.joseilbo.com/news/news_read.php?class=7&uid=582879",
+   "source": "조세일보",
+   "summary": "",
+   "time": 1798614000000,
+   "firstSeen": 1798627159283
+  },
+  {
+   "id": "dcf2bf500b84f357",
+   "title": "이상길 조세심판원장 \"세금집행부터 입안·조세심판까지, 공직자로서 더 없는 축복\"",
+   "link": "https://www.taxtimes.co.kr/news/article.html?no=278492",
+   "source": "한국세정신문",
+   "summary": "",
+   "time": 1798614000000,
+   "firstSeen": 1798627159283
+  },
+  {
+   "id": "b91d0c4a25b15413",
+   "title": "퇴임하는 이상길 조세심판원장 “개혁의 칼날 우리 스스로 겨눠…머리 숙여 감사”",
+   "link": "https://www.tfmedia.co.kr/news/article.html?no=210233",
+   "source": "조세금융신문",
+   "summary": "",
+   "time": 1798614000000,
+   "firstSeen": 1798627159283
+  },
+  {
+   "id": "96b50b440e4722bf",
+   "title": "인천지방세무사회·의정부지역회, 지역사회에 따뜻한 나눔 실천",
+   "link": "https://www.intn.co.kr/news/articleView.html?idxno=3001354",
+   "source": "국세신문",
+   "summary": "",
+   "time": 1798613450000,
+   "firstSeen": 1798627159283
+  },
+  {
+   "id": "f3f4cc9db05979f6",
+   "title": "정완기(전 북광주세무서 재산세과장) 세무사 개업",
+   "link": "https://www.taxtimes.co.kr/news/article.html?no=278495",
+   "source": "한국세정신문",
+   "summary": "",
+   "time": 1798613183000,
+   "firstSeen": 1798627159283
+  },
+  {
+   "id": "4db69c9dcbb79f8b",
+   "title": "마약 차단에 금융범죄 수사로 특별성과금 받는다",
+   "link": "https://www.taxtimes.co.kr/news/article.html?no=278494",
+   "source": "한국세정신문",
+   "summary": "",
+   "time": 1798612864000,
+   "firstSeen": 1798627159283
+  },
+  {
+   "id": "c2101e00484e14a4",
+   "title": "관세청, 2026년 하반기 특별성과 우수공무원 포상 실시",
+   "link": "https://www.intn.co.kr/news/articleView.html?idxno=3001351",
+   "source": "국세신문",
+   "summary": "",
+   "time": 1798610802000,
+   "firstSeen": 1798627159283
+  },
+  {
+   "id": "35d4f00df35e8a0a",
+   "title": "임이자 국민의힘 정책위의장, 농어업 분야 지방세 감면 3년 연장 이끌어",
+   "link": "https://www.intn.co.kr/news/articleView.html?idxno=3001350",
+   "source": "국세신문",
+   "summary": "",
+   "time": 1798610749000,
+   "firstSeen": 1798627159283
+  },
+  {
+   "id": "a227a127150dede8",
+   "title": "PG사 악용해 자영업자 카드매출 유령회사로 허위신고…부가세 254억원 포탈",
+   "link": "https://www.taxtimes.co.kr/news/article.html?no=278491",
+   "source": "한국세정신문",
+   "summary": "",
+   "time": 1798610459000,
+   "firstSeen": 1798627159283
+  },
+  {
+   "id": "eece7fc9fd081333",
+   "title": "세무사회, 전산세무회계 자격시험 시험감독 대폭 강화",
+   "link": "https://www.taxtimes.co.kr/news/article.html?no=278488",
+   "source": "한국세정신문",
+   "summary": "",
+   "time": 1798610252000,
+   "firstSeen": 1798627159283
+  },
+  {
+   "id": "5af755aa18553bcd",
+   "title": "인천세무사회, 인천시와 손잡고 고향사랑기부제 확산 나선다",
+   "link": "https://www.tfmedia.co.kr/news/article.html?no=210229",
+   "source": "조세금융신문",
+   "summary": "",
+   "time": 1798608501000,
+   "firstSeen": 1798627159283
+  },
+  {
+   "id": "01be1f9373613c2f",
+   "title": "[이슈체크] 국회 민생법 '필버' 제동…‘취득세 성실신고제’ 등 연내 처리 안갯속",
+   "link": "https://www.tfmedia.co.kr/news/article.html?no=210231",
+   "source": "조세금융신문",
+   "summary": "",
+   "time": 1798608201000,
+   "firstSeen": 1798627159283
+  },
+  {
+   "id": "1cecc3ca2f63bdc9",
+   "title": "관세청, ‘마약 밀반입 차단-무역 기반 금융범죄 수사’ 등 올 하반기 특별성과 4팀 선정 ‘포상’",
+   "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61794",
+   "source": "세정일보",
+   "summary": "",
+   "time": 1798608192000,
+   "firstSeen": 1798627159283
+  },
+  {
+   "id": "940575dee0caf7cd",
+   "title": "세무사회, 'CTA 양도·CTA TaxDB' 내년 1월 정식 출시…직무혁신 가속",
+   "link": "http://www.joseilbo.com/news/news_read.php?class=10&uid=582870",
+   "source": "조세일보",
+   "summary": "",
+   "time": 1798607700000,
+   "firstSeen": 1798627159283
+  },
+  {
+   "id": "775ad235a403fcf4",
+   "title": "인천지방세무사회·의정부지역세무사회, 어려운 이웃에 성금 200만원 전달",
+   "link": "http://www.joseilbo.com/news/news_read.php?class=10&uid=582869",
+   "source": "조세일보",
+   "summary": "",
+   "time": 1798606800000,
+   "firstSeen": 1798627159283
+  },
+  {
+   "id": "c440cd3b72a08528",
+   "title": "신고기한 놓쳐도 1주일 이내 신고하면 무신고가산세 75% 감면",
+   "link": "http://www.joseilbo.com/news/news_read.php?class=7&uid=582868",
+   "source": "조세일보",
+   "summary": "",
+   "time": 1798606800000,
+   "firstSeen": 1798627159283
+  },
+  {
+   "id": "16ac13529ff7d049",
+   "title": "이 대통령 \"찔끔이라구요?\"…\"세금 감면액 2조 6천억원, 작은 액수 아냐\" 반박",
+   "link": "http://www.joseilbo.com/news/news_read.php?class=32&uid=582867",
+   "source": "조세일보",
+   "summary": "",
+   "time": 1798606469000,
+   "firstSeen": 1798627159283
+  },
+  {
+   "id": "15e954ff7d581ade",
+   "title": "국세청, 2025 부동산 등 세무조사로 양도소득세 2362억 부과",
+   "link": "https://www.intn.co.kr/news/articleView.html?idxno=3001345",
+   "source": "국세신문",
+   "summary": "",
+   "time": 1798606282000,
+   "firstSeen": 1798627159283
+  },
+  {
+   "id": "119820e621b2d37b",
+   "title": "인천지방세무사회·의정부지역세무사회, 요양원 등 지역사회에 따뜻한 나눔 실천",
+   "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61792",
+   "source": "세정일보",
+   "summary": "",
+   "time": 1798606258000,
+   "firstSeen": 1798627159283
+  },
+  {
+   "id": "337a84e96546ff91",
+   "title": "인천세무사회, 양주 요양원·외국인노동자학교에 성금 전달",
+   "link": "https://www.taxtimes.co.kr/news/article.html?no=278489",
+   "source": "한국세정신문",
+   "summary": "",
+   "time": 1798604693000,
+   "firstSeen": 1798627159283
+  },
+  {
+   "id": "3489ff1aa75f71df",
+   "title": "중부세무사회, 안나의 집 연말맞아 훈훈한 후원과 배식봉사 나눔",
+   "link": "https://www.tfmedia.co.kr/news/article.html?no=210230",
+   "source": "조세금융신문",
+   "summary": "",
+   "time": 1798602482000,
+   "firstSeen": 1798627159283
+  },
+  {
+   "id": "283a895e77d3f986",
+   "title": "“18년째 150만원 기본공제, 숨은 증세 됐다”…입법처 “독일식 물가연동 우선 검토해야”",
+   "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61790",
+   "source": "세정일보",
+   "summary": "",
+   "time": 1798601104000,
+   "firstSeen": 1798627159283
+  },
+  {
+   "id": "ee71ad32bf65caa7",
+   "title": "기획처, '교육재정교부금 산정방식 개편' 특별성과포상",
+   "link": "https://www.taxtimes.co.kr/news/article.html?no=278485",
+   "source": "한국세정신문",
+   "summary": "",
+   "time": 1798599634000,
+   "firstSeen": 1798627159283
+  },
   {
    "id": "a2ef2c40b5764990",
    "title": "세무사회 자격시험 감독 강화…수험생 준수사항 위반 등 16건 적발",
