@@ -1,6 +1,141 @@
 {
- "updatedAt": 1798582339783,
+ "updatedAt": 1798598455272,
  "articles": [
+  {
+   "id": "a2ef2c40b5764990",
+   "title": "세무사회 자격시험 감독 강화…수험생 준수사항 위반 등 16건 적발",
+   "link": "http://www.joseilbo.com/news/news_read.php?class=10&uid=582857",
+   "source": "조세일보",
+   "summary": "",
+   "time": 1798597200000,
+   "firstSeen": 1798598455271
+  },
+  {
+   "id": "9a9e9b8773ec6735",
+   "title": "정재열 관세사회장 “관세 성실신고확인제 정착·관세사법 전면개정 추진”",
+   "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61787",
+   "source": "세정일보",
+   "summary": "",
+   "time": 1798596327000,
+   "firstSeen": 1798598455271
+  },
+  {
+   "id": "5640f87d2201584c",
+   "title": "국세청, 1월 4일부터 연말정산 상황실 가동…간소화 서비스 15일 개통",
+   "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61786",
+   "source": "세정일보",
+   "summary": "",
+   "time": 1798595959000,
+   "firstSeen": 1798598455271
+  },
+  {
+   "id": "c8e93899b357be0e",
+   "title": "세무사회, '전산세무회계시험' 감독 강화…부정행위 16건 적발ㆍ시험 무효",
+   "link": "https://www.intn.co.kr/news/articleView.html?idxno=3001333",
+   "source": "국세신문",
+   "summary": "",
+   "time": 1798595831000,
+   "firstSeen": 1798598455271
+  },
+  {
+   "id": "2a7928c239fc70c8",
+   "title": "관세청, 'K-푸드 품목분류(HS) 가이드북' 발간… 우리 먹거리 수출 통관 길잡이",
+   "link": "https://www.intn.co.kr/news/articleView.html?idxno=3001330",
+   "source": "국세신문",
+   "summary": "",
+   "time": 1798594637000,
+   "firstSeen": 1798598455271
+  },
+  {
+   "id": "b9d87498ef7f5a0d",
+   "title": "[기자수첩] 청와대 ‘월급방위대 1호 과제’ 실행을 보며",
+   "link": "https://www.intn.co.kr/news/articleView.html?idxno=3001331",
+   "source": "국세신문",
+   "summary": "",
+   "time": 1798594558000,
+   "firstSeen": 1798598455271
+  },
+  {
+   "id": "79dc60e4f28ee70d",
+   "title": "정보분석 툴 'AI-ONE' 개발…불법 외환거래 118억원 적발해",
+   "link": "https://www.taxtimes.co.kr/news/article.html?no=278480",
+   "source": "한국세정신문",
+   "summary": "",
+   "time": 1798594315000,
+   "firstSeen": 1798598455271
+  },
+  {
+   "id": "bad060b4c854623d",
+   "title": "'K-푸드 품목분류 가이드북' 발간…김밥·콤부차 수출 통관 돕는다",
+   "link": "http://www.joseilbo.com/news/news_read.php?class=8&uid=582843",
+   "source": "조세일보",
+   "summary": "",
+   "time": 1798594078000,
+   "firstSeen": 1798598455271
+  },
+  {
+   "id": "024710c192071af6",
+   "title": "김밥인데 속재료에 따라 육류·어류로 분류될 수 있다",
+   "link": "https://www.taxtimes.co.kr/news/article.html?no=278481",
+   "source": "한국세정신문",
+   "summary": "",
+   "time": 1798593281000,
+   "firstSeen": 1798598455271
+  },
+  {
+   "id": "f1fee9fc233bbf67",
+   "title": "올해의 인천공항세관인에 지현애 주무관…이중 판독체계 구축",
+   "link": "https://www.taxtimes.co.kr/news/article.html?no=278478",
+   "source": "한국세정신문",
+   "summary": "",
+   "time": 1798593029000,
+   "firstSeen": 1798598455271
+  },
+  {
+   "id": "00db24a5e4b97933",
+   "title": "40세 미만 생애최초 취득세 감면 300만원으로 확대된다…오피스텔도 포함",
+   "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61785",
+   "source": "세정일보",
+   "summary": "",
+   "time": 1798592121000,
+   "firstSeen": 1798598455271
+  },
+  {
+   "id": "56ed50e333a96ff5",
+   "title": "서울 6억 이상 아파트 산 2030세대 10명 중 6명 ‘가족자금’ 동원",
+   "link": "https://www.intn.co.kr/news/articleView.html?idxno=3001328",
+   "source": "국세신문",
+   "summary": "",
+   "time": 1798591974000,
+   "firstSeen": 1798598455271
+  },
+  {
+   "id": "1f174c91d696e001",
+   "title": "한국세무사회, '2026 연말정산 세무' 발간",
+   "link": "https://www.taxtimes.co.kr/news/article.html?no=278477",
+   "source": "한국세정신문",
+   "summary": "",
+   "time": 1798589163000,
+   "firstSeen": 1798598455271
+  },
+  {
+   "id": "c67e2a6554c9fc4b",
+   "title": "인천지방세무사회, 인천광역시와 고향사랑기부제 활성화 업무협약 체결",
+   "link": "https://www.taxtimes.co.kr/news/article.html?no=278475",
+   "source": "한국세정신문",
+   "summary": "",
+   "time": 1798587816000,
+   "firstSeen": 1798598455271
+  },
+  {
+   "id": "a7d629e78b96d1cb",
+   "title": "강화된 체납징수 “빚내서라도 세금 내라는 국세청…징수실적주의 폐지해야”",
+   "link": "https://www.intn.co.kr/news/articleView.html?idxno=3001324",
+   "source": "국세신문",
+   "summary": "",
+   "time": 1798587000000,
+   "firstSeen": 1798598455271
+  },
   {
    "id": "1218c6ccad67c698",
    "title": "체납자에 “빚내서라도 세금 내라”…납세자연맹, 국세청 징수실적주의 정면 비판",
@@ -693,6 +828,15 @@
    "summary": "",
    "time": 1798504197000,
    "firstSeen": 1798526108648
+  },
+  {
+   "id": "a215899419bf5f92",
+   "title": "[현장] 김태수 동대문세무서장 명예퇴임…33년 국세행정 마무리",
+   "link": "https://www.tfmedia.co.kr/news/article.html?no=210178",
+   "source": "조세금융신문",
+   "summary": "",
+   "time": 1798504197000,
+   "firstSeen": 1798598455271
   },
   {
    "id": "0a9de9df2a4d2267",
