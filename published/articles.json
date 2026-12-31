@@ -1,6 +1,555 @@
 {
- "updatedAt": 1798676847986,
+ "updatedAt": 1798703780491,
  "articles": [
+  {
+   "id": "559c594963aa0b61",
+   "title": "2026년 하반기 초임세무서장 프로필(12월 31일자)",
+   "link": "https://www.intn.co.kr/news/articleView.html?idxno=3001402",
+   "source": "국세신문",
+   "summary": "",
+   "time": 1798703341000,
+   "firstSeen": 1798703780491
+  },
+  {
+   "id": "5cce8062e962e5a9",
+   "title": "[인사후평] 국세청장 ‘측근 4인방’ 중 2명 교체…세대 13기 전성시대?",
+   "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61822",
+   "source": "세정일보",
+   "summary": "",
+   "time": 1798702318000,
+   "firstSeen": 1798703780491
+  },
+  {
+   "id": "d4c73d8c5fd9d7f3",
+   "title": "지방세입 체납관리단 ‘1만명’으로 확대…체납자 1200만명 전수 확인",
+   "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61821",
+   "source": "세정일보",
+   "summary": "",
+   "time": 1798700929000,
+   "firstSeen": 1798703780491
+  },
+  {
+   "id": "38af46f2662ef795",
+   "title": "증평군, 충청권 최초로 민간위탁 사업비 검증에 세무사 참여",
+   "link": "http://www.joseilbo.com/news/news_read.php?class=10&uid=582954",
+   "source": "조세일보",
+   "summary": "",
+   "time": 1798700400000,
+   "firstSeen": 1798703780491
+  },
+  {
+   "id": "3931a6ad821ae807",
+   "title": "[인물] 세원정보과장 최병구·감찰과장 최원수…안덕수 청장 첫 복심",
+   "link": "https://www.intn.co.kr/news/articleView.html?idxno=3001401",
+   "source": "국세신문",
+   "summary": "",
+   "time": 1798700238000,
+   "firstSeen": 1798703780491
+  },
+  {
+   "id": "af8cd331255fcabd",
+   "title": "국세청, 서장급 134명 하반기 전보인사 단행",
+   "link": "https://www.taxtimes.co.kr/news/article.html?no=278523",
+   "source": "한국세정신문",
+   "summary": "",
+   "time": 1798700033000,
+   "firstSeen": 1798703780491
+  },
+  {
+   "id": "af8e28addbaa7f80",
+   "title": "충북 증평군도 민간위탁 사업비 '결산서 검사' 조례 공포",
+   "link": "https://www.taxtimes.co.kr/news/article.html?no=278524",
+   "source": "한국세정신문",
+   "summary": "",
+   "time": 1798700020000,
+   "firstSeen": 1798703780491
+  },
+  {
+   "id": "6f8303903cb75448",
+   "title": "[프로필]초임세무서장(23명)",
+   "link": "https://www.taxtimes.co.kr/news/article.html?no=278522",
+   "source": "한국세정신문",
+   "summary": "",
+   "time": 1798698747000,
+   "firstSeen": 1798703780491
+  },
+  {
+   "id": "8d13bb9856a1a3db",
+   "title": "국세청, 하반기 과장급 전보인사 단행…역량·성과 중심 적재적소 배치",
+   "link": "https://www.intn.co.kr/news/articleView.html?idxno=3001399",
+   "source": "국세신문",
+   "summary": "",
+   "time": 1798698583000,
+   "firstSeen": 1798703780491
+  },
+  {
+   "id": "325f6feebc4356e6",
+   "title": "[인사]국세청 부이사관·과장급·초임세무서장 전보",
+   "link": "http://www.joseilbo.com/news/news_read.php?class=7&uid=582949",
+   "source": "조세일보",
+   "summary": "",
+   "time": 1798697726000,
+   "firstSeen": 1798703780491
+  },
+  {
+   "id": "c448612fef69b86f",
+   "title": "[인사] 국세청 부이사관 및 과장급 전보",
+   "link": "https://www.tfmedia.co.kr/news/article.html?no=210252",
+   "source": "조세금융신문",
+   "summary": "",
+   "time": 1798697450000,
+   "firstSeen": 1798703780491
+  },
+  {
+   "id": "85c2ca6f6a34f0fb",
+   "title": "[인사]국세청 부이사관·과장급·초임세무서장 전보(134명)",
+   "link": "https://www.taxtimes.co.kr/news/article.html?no=278521",
+   "source": "한국세정신문",
+   "summary": "",
+   "time": 1798697174000,
+   "firstSeen": 1798703780491
+  },
+  {
+   "id": "b701ff74b0423882",
+   "title": "국세청 `26년 마지막 과장급 인사 단행…부이사관 인사 6명 포함 총 134명",
+   "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61820",
+   "source": "세정일보",
+   "summary": "",
+   "time": 1798696924000,
+   "firstSeen": 1798703780491
+  },
+  {
+   "id": "0cfc029e22c9a840",
+   "title": "송옥주 의원, 농협상호금융 이자 환원 과세막는 입법 추진",
+   "link": "https://www.intn.co.kr/news/articleView.html?idxno=3001395",
+   "source": "국세신문",
+   "summary": "",
+   "time": 1798696723000,
+   "firstSeen": 1798703780491
+  },
+  {
+   "id": "19fdd28a65d1af9b",
+   "title": "김용식 인천세관장, 취임식 대신 해상특송센터·세관검사장 찾아",
+   "link": "https://www.taxtimes.co.kr/news/article.html?no=278518",
+   "source": "한국세정신문",
+   "summary": "",
+   "time": 1798696680000,
+   "firstSeen": 1798703780491
+  },
+  {
+   "id": "1860eb87c8e76b6b",
+   "title": "소득세 하위 2개 과세표준 구간 조정, 5년간 13조 세수 감소 전망",
+   "link": "https://www.taxtimes.co.kr/news/article.html?no=278517",
+   "source": "한국세정신문",
+   "summary": "",
+   "time": 1798696595000,
+   "firstSeen": 1798703780491
+  },
+  {
+   "id": "4d1d5b59e515968c",
+   "title": "이진희 제63대 서울본부세관장 취임…\"믿음직한 세관 만들겠다\"",
+   "link": "http://www.joseilbo.com/news/news_read.php?class=8&uid=582946",
+   "source": "조세일보",
+   "summary": "",
+   "time": 1798696160000,
+   "firstSeen": 1798703780491
+  },
+  {
+   "id": "b8b1a4f1cbbdd5cb",
+   "title": "김혜리 세무사, 세무 부문 ‘2026 올해를 빛낸 인물 대상’ 수상",
+   "link": "https://www.intn.co.kr/news/articleView.html?idxno=3001392",
+   "source": "국세신문",
+   "summary": "",
+   "time": 1798695742000,
+   "firstSeen": 1798703780491
+  },
+  {
+   "id": "34a49553a06d9523",
+   "title": "관세국경 지킨 세관인 5명, 제12회 대한민국 공무원상 수상",
+   "link": "http://www.joseilbo.com/news/news_read.php?class=7&uid=582943",
+   "source": "조세일보",
+   "summary": "",
+   "time": 1798695375000,
+   "firstSeen": 1798703780491
+  },
+  {
+   "id": "78587bfd8d9a4fcb",
+   "title": "새해 월세 세액공제 한도 1400만원…지방 中企 취업 청년 10년 소득세 감면",
+   "link": "https://www.intn.co.kr/news/articleView.html?idxno=3001389",
+   "source": "국세신문",
+   "summary": "",
+   "time": 1798694222000,
+   "firstSeen": 1798703780491
+  },
+  {
+   "id": "6281a4fb80a002c2",
+   "title": "국내 유통 목적 대마초 636kg 적발…관세청 개청 이래 최대",
+   "link": "https://www.taxtimes.co.kr/news/article.html?no=278515",
+   "source": "한국세정신문",
+   "summary": "",
+   "time": 1798693732000,
+   "firstSeen": 1798703780491
+  },
+  {
+   "id": "a9bdb6015b844819",
+   "title": "서울 오피스텔‧상가 기준시가 또 올랐다…전국적으로는 2년 연속 하락",
+   "link": "https://www.tfmedia.co.kr/news/article.html?no=210251",
+   "source": "조세금융신문",
+   "summary": "",
+   "time": 1798693630000,
+   "firstSeen": 1798703780491
+  },
+  {
+   "id": "8698fc086446ab6f",
+   "title": "올해 11월까지 국세수입 453.9조원…전년比 100.3조원 증가",
+   "link": "https://www.intn.co.kr/news/articleView.html?idxno=3001388",
+   "source": "국세신문",
+   "summary": "",
+   "time": 1798693034000,
+   "firstSeen": 1798703780491
+  },
+  {
+   "id": "abe009e4295d12cb",
+   "title": "서울본부세관, 제63대 이진희 세관장 취임",
+   "link": "https://www.intn.co.kr/news/articleView.html?idxno=3001385",
+   "source": "국세신문",
+   "summary": "",
+   "time": 1798692293000,
+   "firstSeen": 1798703780491
+  },
+  {
+   "id": "ef9eb9f0ecd15967",
+   "title": "[프로필]관세청 고위공무원 나급 전보(5명)",
+   "link": "https://www.taxtimes.co.kr/news/article.html?no=278513",
+   "source": "한국세정신문",
+   "summary": "",
+   "time": 1798691194000,
+   "firstSeen": 1798703780491
+  },
+  {
+   "id": "db97e4a581c49561",
+   "title": "‘취득세 5% 공제법’은 통과됐지만…정작 ‘취득세 성실신고확인제’는 본회의 대기",
+   "link": "https://www.tfmedia.co.kr/news/article.html?no=210246",
+   "source": "조세금융신문",
+   "summary": "",
+   "time": 1798690827000,
+   "firstSeen": 1798703780491
+  },
+  {
+   "id": "c4497542f67b260b",
+   "title": "관세청 사무관 출신, 대기업 4곳 '취업가능'하다는 판정받아",
+   "link": "https://www.taxtimes.co.kr/news/article.html?no=278514",
+   "source": "한국세정신문",
+   "summary": "",
+   "time": 1798688432000,
+   "firstSeen": 1798703780491
+  },
+  {
+   "id": "011dd17cdaa1daef",
+   "title": "매출 100억 이상 회계법인 83곳, 50억 이상 세무법인 209곳",
+   "link": "https://www.taxtimes.co.kr/news/article.html?no=278511",
+   "source": "한국세정신문",
+   "summary": "",
+   "time": 1798686468000,
+   "firstSeen": 1798703780491
+  },
+  {
+   "id": "39c192cb6080b3c9",
+   "title": "[인사]관세청 고위공무원 나급 전보(5명)",
+   "link": "https://www.taxtimes.co.kr/news/article.html?no=278512",
+   "source": "한국세정신문",
+   "summary": "",
+   "time": 1798686431000,
+   "firstSeen": 1798703780491
+  },
+  {
+   "id": "5464b89654283948",
+   "title": "오피스텔·상업용건물, '27년 기준시가 각각 0.47%, 0.81% 하락",
+   "link": "https://www.intn.co.kr/news/articleView.html?idxno=3001371",
+   "source": "국세신문",
+   "summary": "",
+   "time": 1798686000000,
+   "firstSeen": 1798703780491
+  },
+  {
+   "id": "1f54f37e64be0f7b",
+   "title": "전기차 개별소비세 감면한도 200만원⋯2028년엔 100만원으로 축소",
+   "link": "http://www.joseilbo.com/news/news_read.php?class=7&uid=582934",
+   "source": "조세일보",
+   "summary": "",
+   "time": 1798686000000,
+   "firstSeen": 1798703780491
+  },
+  {
+   "id": "9e5ab9e03b5ca243",
+   "title": "내년 오피스텔·상업용 건물 기준시가 모두 하락",
+   "link": "https://www.taxtimes.co.kr/news/article.html?no=278498",
+   "source": "한국세정신문",
+   "summary": "",
+   "time": 1798686000000,
+   "firstSeen": 1798703780491
+  },
+  {
+   "id": "8cb300e69afc83b6",
+   "title": "국세청 종합청렴도 3등급....전년 대비 1등급 상승",
+   "link": "https://www.intn.co.kr/news/articleView.html?idxno=3001381",
+   "source": "국세신문",
+   "summary": "",
+   "time": 1798685274000,
+   "firstSeen": 1798703780491
+  },
+  {
+   "id": "21523b5bd466c402",
+   "title": "‘세수 훈풍’ 이어진다…11월 누계 국세 454조 돌파, 재추계 진도율 94.8%",
+   "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61819",
+   "source": "세정일보",
+   "summary": "",
+   "time": 1798684535000,
+   "firstSeen": 1798703780491
+  },
+  {
+   "id": "2de31e00b939a54d",
+   "title": "한국세무사고시회 황지환 홍보법제센터장·백승수 상임이사 국회 앞 1인 시위",
+   "link": "https://www.taxtimes.co.kr/news/article.html?no=278507",
+   "source": "한국세정신문",
+   "summary": "",
+   "time": 1798684449000,
+   "firstSeen": 1798703780491
+  },
+  {
+   "id": "7917f96d290a9af4",
+   "title": "[`27 달라지는 세제] 세무서 방문 줄인다…사업자등록·체납내역도 행정복지센터서 발급",
+   "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61818",
+   "source": "세정일보",
+   "summary": "",
+   "time": 1798684081000,
+   "firstSeen": 1798703780491
+  },
+  {
+   "id": "6b774f2e4d81262f",
+   "title": "[`27 달라지는 세제] 관세체납 실태확인 시작…은닉재산 포상금 상한도 폐지",
+   "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61817",
+   "source": "세정일보",
+   "summary": "",
+   "time": 1798683679000,
+   "firstSeen": 1798703780491
+  },
+  {
+   "id": "2013ca647aba4f1e",
+   "title": "[`27 달라지는 세제] 음식점 의제매입 우대 2년 연장…농어업 대행·공공형 기숙사 부가세 면제 상시화",
+   "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61816",
+   "source": "세정일보",
+   "summary": "",
+   "time": 1798683594000,
+   "firstSeen": 1798703780491
+  },
+  {
+   "id": "eb31de8a5e751771",
+   "title": "[`27 달라지는 세제] 국내주식 투자하면 세금 깎아준다…ISA·BDC 출시하고 고배당주 분리과세",
+   "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61815",
+   "source": "세정일보",
+   "summary": "",
+   "time": 1798683381000,
+   "firstSeen": 1798703780491
+  },
+  {
+   "id": "7999f87e430a382e",
+   "title": "중국으로 밀수출된 도난차량, 끈질긴 설득으로 피해자에게 환수",
+   "link": "https://www.taxtimes.co.kr/news/article.html?no=278506",
+   "source": "한국세정신문",
+   "summary": "",
+   "time": 1798683245000,
+   "firstSeen": 1798703780491
+  },
+  {
+   "id": "14c01154442641db",
+   "title": "[`27 달라지는 세제] 프리랜서 원천징수 3.3%→2.2%…월세공제 한도 1400만원",
+   "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61814",
+   "source": "세정일보",
+   "summary": "",
+   "time": 1798683199000,
+   "firstSeen": 1798703780491
+  },
+  {
+   "id": "dc95a530c97396d7",
+   "title": "[`27 달라지는 세제] 중소기업 졸업해도 3년간 감면 점감…지방·전남광주 특구 창업 혜택 강화",
+   "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61813",
+   "source": "세정일보",
+   "summary": "",
+   "time": 1798683048000,
+   "firstSeen": 1798703780491
+  },
+  {
+   "id": "8317168c32608361",
+   "title": "[`27 달라지는 세제] ‘국내생산세액공제’ 10년 한시 신설…R&D·투자 공제율 지방 최대 1.5배 우대",
+   "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61812",
+   "source": "세정일보",
+   "summary": "",
+   "time": 1798682965000,
+   "firstSeen": 1798703780491
+  },
+  {
+   "id": "02abc16d504b5bea",
+   "title": "[`27 달라지는 세제] 가업상속공제 1000억원 혜택…마트·약국·택시업 등은 제외",
+   "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61811",
+   "source": "세정일보",
+   "summary": "",
+   "time": 1798682883000,
+   "firstSeen": 1798703780491
+  },
+  {
+   "id": "01b5ddc321422e5b",
+   "title": "[`27 달라지는 세제] 15년 이상 살아야 종부세 공제 50%…보유기간 공제는 `28년 폐지",
+   "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61810",
+   "source": "세정일보",
+   "summary": "",
+   "time": 1798682806000,
+   "firstSeen": 1798703780491
+  },
+  {
+   "id": "d390165758382a8c",
+   "title": "11월까지 국세수입 453조9천억원…100조3천억원 증가",
+   "link": "https://www.taxtimes.co.kr/news/article.html?no=278505",
+   "source": "한국세정신문",
+   "summary": "",
+   "time": 1798682620000,
+   "firstSeen": 1798703780491
+  },
+  {
+   "id": "3b44e9244cc201ca",
+   "title": "세무법인HKL '稅相 읽기'(79) \"국가 등에 귀속 확정된 부동산의 잠정적 취득에 취득세 부과는 잘못\"",
+   "link": "https://www.intn.co.kr/news/articleView.html?idxno=3001373",
+   "source": "국세신문",
+   "summary": "",
+   "time": 1798682579000,
+   "firstSeen": 1798703780491
+  },
+  {
+   "id": "c7d915989bfd4e58",
+   "title": "11월까지 국세 453.9조…전년보다 100조 더 걷혔다",
+   "link": "http://www.joseilbo.com/news/news_read.php?class=7&uid=582929",
+   "source": "조세일보",
+   "summary": "",
+   "time": 1798682400000,
+   "firstSeen": 1798703780491
+  },
+  {
+   "id": "155c1f83fbe863e4",
+   "title": "관세국경 최전선 지킨 주역들... 관세청 ‘제12회 대한민국 공무원상’ 5명 수상",
+   "link": "https://www.intn.co.kr/news/articleView.html?idxno=3001376",
+   "source": "국세신문",
+   "summary": "",
+   "time": 1798681667000,
+   "firstSeen": 1798703780491
+  },
+  {
+   "id": "0492f423bde8d70e",
+   "title": "관세청, 올해의 마약단속왕에 권영규 주무관 선정",
+   "link": "https://www.intn.co.kr/news/articleView.html?idxno=3001375",
+   "source": "국세신문",
+   "summary": "",
+   "time": 1798681579000,
+   "firstSeen": 1798703780491
+  },
+  {
+   "id": "a171f92dcd2c63a2",
+   "title": "평택직할세관, 적극적인 세정지원으로 기업 경영 부담 완화",
+   "link": "https://www.intn.co.kr/news/articleView.html?idxno=3001374",
+   "source": "국세신문",
+   "summary": "",
+   "time": 1798681533000,
+   "firstSeen": 1798703780491
+  },
+  {
+   "id": "0ee001297fc75640",
+   "title": "[`27 달라지는 세제] 10년 살면 양도세 기본공제 2500만원…다주택자 중과 부담도 낮춘다",
+   "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61809",
+   "source": "세정일보",
+   "summary": "",
+   "time": 1798681303000,
+   "firstSeen": 1798703780491
+  },
+  {
+   "id": "d112cd464d092018",
+   "title": "이근후 상임심판관, 조세심판원장 직무대리 발령",
+   "link": "https://www.taxtimes.co.kr/news/article.html?no=278504",
+   "source": "한국세정신문",
+   "summary": "",
+   "time": 1798681084000,
+   "firstSeen": 1798703780491
+  },
+  {
+   "id": "ff4b81ecc23d059a",
+   "title": "[전문가 칼럼] 가업승계 증여특례, 6월 30일까지 증여해야 지금 기준 적용된다",
+   "link": "https://www.tfmedia.co.kr/news/article.html?no=210244",
+   "source": "조세금융신문",
+   "summary": "",
+   "time": 1798681018000,
+   "firstSeen": 1798703780491
+  },
+  {
+   "id": "d59ede7e2bf0171c",
+   "title": "취득세 신고 때 ‘세무사 성실신고확인' 받으면 5% 세액공제…지방세특례제한법 본회의 통과",
+   "link": "https://www.intn.co.kr/news/articleView.html?idxno=3001370",
+   "source": "국세신문",
+   "summary": "",
+   "time": 1798679312000,
+   "firstSeen": 1798703780491
+  },
+  {
+   "id": "9efb4dd4f3316fbf",
+   "title": "[새해 달라지는 조세上] '국내생산세액공제' 신설·中企 세제지원 점감구조 도입",
+   "link": "https://www.taxtimes.co.kr/news/article.html?no=278499",
+   "source": "한국세정신문",
+   "summary": "",
+   "time": 1798679141000,
+   "firstSeen": 1798703780491
+  },
+  {
+   "id": "f881766b3a693077",
+   "title": "[새해 달라지는 조세中]수도권 1세대1주택자, 비수도권 이주시 2년간 양도세 한시 감면",
+   "link": "https://www.taxtimes.co.kr/news/article.html?no=278500",
+   "source": "한국세정신문",
+   "summary": "",
+   "time": 1798679132000,
+   "firstSeen": 1798703780491
+  },
+  {
+   "id": "9c8f99222f88adce",
+   "title": "[새해 달라지는 조세下]고배당기업 배당 분리과세…14~30% 세율",
+   "link": "https://www.taxtimes.co.kr/news/article.html?no=278501",
+   "source": "한국세정신문",
+   "summary": "",
+   "time": 1798679118000,
+   "firstSeen": 1798703780491
+  },
+  {
+   "id": "db1c97d4867aaefc",
+   "title": "관세청, 「2026년 올해의 관세인」에 안진우 사무관 선정...마약감시체계 재설계",
+   "link": "https://www.intn.co.kr/news/articleView.html?idxno=3001358",
+   "source": "국세신문",
+   "summary": "",
+   "time": 1798679072000,
+   "firstSeen": 1798703780491
+  },
+  {
+   "id": "a0d451d973824b1c",
+   "title": "관세청, 대한민국 공무원상 5명 수상…안용락 관세청 주무관 근정포장 ‘중국 도난차량 환수’ 공로",
+   "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61808",
+   "source": "세정일보",
+   "summary": "",
+   "time": 1798678236000,
+   "firstSeen": 1798703780491
+  },
+  {
+   "id": "679c9d5a4eb44120",
+   "title": "관세청 올해의 마약 단속왕에 ‘권영규 주무관’…역대 최대 규모 대마초 (636kg) 밀반입 적발",
+   "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61807",
+   "source": "세정일보",
+   "summary": "",
+   "time": 1798677569000,
+   "firstSeen": 1798703780491
+  },
   {
    "id": "ac0c3c8793358e5e",
    "title": "신축주택 5년 내 팔았는데... 상가까지 팔아야 취득세 중과 면제?",
@@ -18,6 +567,24 @@
    "summary": "",
    "time": 1798675200000,
    "firstSeen": 1798676847985
+  },
+  {
+   "id": "9e4cb581f7038d9b",
+   "title": "[판례평석] 특정법인의 채무를 면제한 경우 ‘특정법인의 이익’은 부채감소액 자체이며, 소멸한 이월결손금에 상응하는 장래 법인세는 차감할 수 없어",
+   "link": "https://www.intn.co.kr/news/articleView.html?idxno=3001344",
+   "source": "국세신문",
+   "summary": "",
+   "time": 1798675200000,
+   "firstSeen": 1798703780491
+  },
+  {
+   "id": "4166320dfaf61326",
+   "title": "[‘절세 노하우’ 세무상담] 자금출처조사, 차용증만 있으면 증여세 피할 수 있을까",
+   "link": "https://www.intn.co.kr/news/articleView.html?idxno=3001342",
+   "source": "국세신문",
+   "summary": "",
+   "time": 1798675200000,
+   "firstSeen": 1798703780491
   },
   {
    "id": "ce06db935ac3fab3",
@@ -146,6 +713,15 @@
    "firstSeen": 1798676847985
   },
   {
+   "id": "d86dac6a01aee5d2",
+   "title": "[국세 예규] 사업관련 취득 재화 무상제공 때 매입세액 불공제 가능할까?",
+   "link": "https://www.intn.co.kr/news/articleView.html?idxno=3001347",
+   "source": "국세신문",
+   "summary": "",
+   "time": 1798664400000,
+   "firstSeen": 1798703780491
+  },
+  {
    "id": "1b833b54a0e822a5",
    "title": "이탈리아, 소득세·車보유세 낮춘 감세 예산안 확정",
    "link": "https://www.tfmedia.co.kr/news/article.html?no=210237",
@@ -179,6 +755,15 @@
    "source": "조세일보",
    "summary": "",
    "time": 1798623000000,
+   "firstSeen": 1798627159283
+  },
+  {
+   "id": "c2101e00484e14a4",
+   "title": "관세청, 2026년 하반기 특별성과 우수공무원 포상 실시",
+   "link": "https://www.intn.co.kr/news/articleView.html?idxno=3001357",
+   "source": "국세신문",
+   "summary": "",
+   "time": 1798620195000,
    "firstSeen": 1798627159283
   },
   {
@@ -332,15 +917,6 @@
    "source": "한국세정신문",
    "summary": "",
    "time": 1798612864000,
-   "firstSeen": 1798627159283
-  },
-  {
-   "id": "c2101e00484e14a4",
-   "title": "관세청, 2026년 하반기 특별성과 우수공무원 포상 실시",
-   "link": "https://www.intn.co.kr/news/articleView.html?idxno=3001351",
-   "source": "국세신문",
-   "summary": "",
-   "time": 1798610802000,
    "firstSeen": 1798627159283
   },
   {
