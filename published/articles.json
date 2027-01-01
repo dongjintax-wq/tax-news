@@ -1,6 +1,33 @@
 {
- "updatedAt": 1798775225784,
+ "updatedAt": 1798807462104,
  "articles": [
+  {
+   "id": "2ceb2a617d55e483",
+   "title": "국세청 vs 보람상조, 세금 전쟁 무승부?",
+   "link": "http://www.joseilbo.com/news/news_read.php?class=7&uid=582979",
+   "source": "조세일보",
+   "summary": "",
+   "time": 1798780661000,
+   "firstSeen": 1798807462103
+  },
+  {
+   "id": "857acefbcccff469",
+   "title": "어려운 지역에 기부하면 공제 더…청년 첫 집 감면도 300만원",
+   "link": "http://www.joseilbo.com/news/news_read.php?class=9&uid=582978",
+   "source": "조세일보",
+   "summary": "",
+   "time": 1798778167000,
+   "firstSeen": 1798807462103
+  },
+  {
+   "id": "6d443d11d60d64fc",
+   "title": "청년 첫 집 취득세 300만원 감면…고향사랑기부 세액공제 확대",
+   "link": "https://www.tfmedia.co.kr/news/article.html?no=210264",
+   "source": "조세금융신문",
+   "summary": "",
+   "time": 1798777818000,
+   "firstSeen": 1798807462103
+  },
   {
    "id": "62fe1cbcc15cf541",
    "title": "[원단 칼럼] 5만 달러의 새해, 사람에 투자하는 세제와 세정",
