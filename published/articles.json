@@ -1,6 +1,33 @@
 {
- "updatedAt": 1798756776645,
+ "updatedAt": 1798775225784,
  "articles": [
+  {
+   "id": "62fe1cbcc15cf541",
+   "title": "[원단 칼럼] 5만 달러의 새해, 사람에 투자하는 세제와 세정",
+   "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61831",
+   "source": "세정일보",
+   "summary": "",
+   "time": 1798765551000,
+   "firstSeen": 1798775225783
+  },
+  {
+   "id": "935abbf5ec0a5da2",
+   "title": "[원단 칼럼] 대한민국 법인세율·소득세율, 과연 적정한가",
+   "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61829",
+   "source": "세정일보",
+   "summary": "",
+   "time": 1798758929000,
+   "firstSeen": 1798775225783
+  },
+  {
+   "id": "f48849d836d4ba5c",
+   "title": "[2027 달라지는 법·제도] “월세 100만원 내면 공제액 최대 34만원 더”…내 세금 얼마나 달라지나",
+   "link": "https://www.tfmedia.co.kr/news/article.html?no=210085",
+   "source": "조세금융신문",
+   "summary": "",
+   "time": 1798756677000,
+   "firstSeen": 1798775225783
+  },
   {
    "id": "e7519c7fca517018",
    "title": "정미년 첫 세금 신고… 부가가치세 '25일'까지",
