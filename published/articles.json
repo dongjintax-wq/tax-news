@@ -1,6 +1,24 @@
 {
- "updatedAt": 1798836707086,
+ "updatedAt": 1798855092030,
  "articles": [
+  {
+   "id": "0ae8497af6cb9592",
+   "title": "[원단 칼럼] 지금의 세무조사는 정의로운가?",
+   "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61830",
+   "source": "세정일보",
+   "summary": "",
+   "time": 1798847074000,
+   "firstSeen": 1798855092029
+  },
+  {
+   "id": "39bfcc618cbebbf4",
+   "title": "[2027 달라지는 법·제도] “코인 과세 또 2년 미뤄진다”…내 돈과 내 집의 새 투자환경",
+   "link": "https://www.tfmedia.co.kr/news/article.html?no=210158",
+   "source": "조세금융신문",
+   "summary": "",
+   "time": 1798843129000,
+   "firstSeen": 1798855092029
+  },
   {
    "id": "b912f524d5f7eca8",
    "title": "[2027년 발행인 신년사] ‘조세정의’ 話頭된 丁未年, 세금 공정한 징수·올바른 쓰임 살펴야”",
